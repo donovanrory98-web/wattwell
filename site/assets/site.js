@@ -65,3 +65,5 @@ function go(n){if(!map)init();var m=marks[n];if(!m)return;map.flyTo(m.getLatLng(
 function load(){if(window.L){init();return}var s=document.createElement('script');s.src='/assets/vendor/leaflet.js';s.onload=init;document.head.appendChild(s)}
 if('IntersectionObserver' in window){var mo=new IntersectionObserver(function(es){if(es[0].isIntersecting){mo.disconnect();load()}},{rootMargin:'300px'});mo.observe(mapEl)}else load()}
 })();
+(function(){var e=document.querySelector('.epc');if(!e)return;if(!('IntersectionObserver' in window)){e.classList.add('in');return}
+var o=new IntersectionObserver(function(x){x.forEach(function(i){if(i.isIntersecting){e.classList.add('in');o.disconnect()}})},{threshold:.5});o.observe(e)})();
