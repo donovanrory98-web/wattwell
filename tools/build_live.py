@@ -198,7 +198,7 @@ def hep(data, today):
             "<li>The property must be your sole or main home on 4 January 2027.</li>"
             "<li>One payment per household, not per person, and not for second homes or empty properties.</li>"
             "<li>Students in eligible student-only homes in bands A to D also qualify.</li></ul>"
-            "<h2>How it’s paid</h2><p>Councils can start paying from 4 January 2027. If you pay council tax by Direct Debit it’s usually paid automatically; "
+            "<h2>How it’s paid</h2><p>Councils can start paying from 4 January 2027. If you pay council tax by Direct Debit it should be paid automatically where your council holds verified bank details; "
             "if not, your council will write to tell you how to get it. The scheme closes at the end of May 2027.</p>"
             "<p class=\"note\">Watch for scams: your council will never ask for your bank details by text or by an unexpected phone call. If in doubt, contact the council directly using the details on its own website.</p>"
             f"<h2>Councils in Sussex and Kent</h2><p>Your district or borough council pays it. Not sure which is yours? Use <a href=\"https://www.gov.uk/find-local-council\" rel=\"noopener\">GOV.UK’s council finder</a>.</p>{lists}"
@@ -208,7 +208,7 @@ def hep(data, today):
              '<div><dt>Who</dt><dd>Council tax bands A to D, England</dd></div><div><dt>From</dt><dd>4 Jan 2027</dd></div>'
              '<div><dt>Paid by</dt><dd>Your council</dd></div><div><dt>Closes</dt><dd>End of May 2027</dd></div></dl></aside>')
     faq = [("Who gets the £100 energy payment?", "Households in England living in a council tax band A to D property as their sole or main home on 4 January 2027."),
-           ("When will the £100 energy payment be paid?", "Councils can start paying from 4 January 2027. Most people who pay council tax by Direct Debit get it automatically; others are contacted by their council."),
+           ("When will the £100 energy payment be paid?", "Councils can start paying from 4 January 2027. If your council already holds verified bank details and confirms you are eligible, you should get it automatically; others are contacted by their council."),
            ("Do I need to apply for the £100 payment?", "Usually not if you pay council tax by Direct Debit. Otherwise your council will tell you what to do. Never give bank details to anyone who contacts you unexpectedly.")]
     return shell("/guides/household-energy-payment", "£100 Household Energy Payment: Sussex & Kent Guide",
                  "Who gets the £100 Household Energy Payment from 4 January 2027, how councils in Sussex and Kent pay it, and how to avoid scams.",
