@@ -15,4 +15,4 @@ Targets anywhere in England: community energy and Transition groups, town and pa
 
 ## Step 4: report
 Commit data/installers.json and push once only if it changed (rule 11). ONE email from rory@wattwell.co.uk to wattwellguide@gmail.com, subject "[Wattwell desk] [today]", plain text, sections ("none" if empty): SENT TODAY (with address used), LINK REQUESTS, CONFIRMED INSTALLERS, LINKS WON, OPT-OUTS, BOUNCES, SOLE TRADERS NOT EMAILED, CALL LIST, NEEDS RORY, TOTALS (sent today vs limit, bounces last 7 days, replies so far, confirmed to date, links won to date, pages read). Then one short message to Rory headed "Wattwell desk ⚡" with SendUserMessage if available.
-Page reader: at most 40 pages a run.
+Page reader: at most 60 pages a run.
