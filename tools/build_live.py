@@ -302,13 +302,13 @@ def events(data, today):
     regs = "".join(f'<h3>{E(r["name"])}</h3><p>{E(r["what"])}</p><p><b>Where:</b> {E(r["where"])}. <b>When:</b> {E(r["usually"])}. <b>Run by:</b> {E(r["organiser"])}.</p>' for r in data.get("regulars", []))
     faq = [("What is an eco open home?", "A home whose owners have made energy-saving changes, such as insulation, solar panels or a heat pump, and open it for a few hours so visitors can see it working and ask what it cost and how it went."),
            ("Are these events free?", "The eco open homes and council advice sessions listed here are free, though most ask you to book because places are limited."),
-           ("Who gives free energy advice in Sussex?", "Energise Sussex Coast runs a free advice service in East Sussex, and many councils offer advice or grant checks. See <a href=\"/right-now\">grants and deadlines</a>.")]
+           ("Where can I get free energy advice?", "Energise Sussex Coast runs a free advice service in East Sussex, and many councils offer advice or grant checks. See <a href=\"/right-now\">grants and deadlines</a>.")]
     body = ((f'<h2>Coming up</h2><ul>{rows}</ul>' if evs else '<h2>Coming up</h2><p>No dated events are published yet for the next few months. We add them every weekday as organisers announce them.</p>')
             + '<h2>Regular events and advice</h2>' + regs
-            + '<p>Running a home-energy event in Sussex or Kent? <a href="/for-installers">Tell us about it</a> and we\'ll add it free.</p>')
-    out["home-energy-events.html"] = shell("/home-energy-events", "Eco Open Homes & Home Energy Events in Sussex and Kent | Wattwell",
-        "Eco open homes, retrofit talks and free energy advice sessions in Sussex and Kent, where you can see heat pumps and solar panels working in real homes.",
-        "Eco open homes and home energy events in Sussex and Kent", "Events",
+            + '<p>Running a home-energy event? <a href="/for-installers">Tell us about it</a> and we\'ll add it free.</p>')
+    out["home-energy-events.html"] = shell("/home-energy-events", "Eco Open Homes & Home Energy Events in the UK | Wattwell",
+        "Eco open homes, retrofit talks and free energy advice sessions across the UK, where you can see heat pumps and solar panels working in real homes.",
+        "Eco open homes and home energy events in the UK", "Events",
         "The best way to judge a heat pump or solar panels is to see them in a neighbour's home and ask what it was really like. Here are the events where you can.",
         body, "", faq, [(r["src"], r["url"]) for r in data.get("regulars", [])], today, "Events")
     return out
@@ -334,7 +334,7 @@ def main():
             if f.endswith(".html"): os.remove(os.path.join(evdir, f))
     evpages = events(data, today)
     pages.update(evpages)
-    pages["right-now.html"] = pages["right-now.html"].replace('<div class="sources">', '<p>Want to see a heat pump or solar panels working first? See <a href="/home-energy-events">eco open homes and home energy events in Sussex and Kent</a>.</p><div class="sources">', 1)
+    pages["right-now.html"] = pages["right-now.html"].replace('<div class="sources">', '<p>Want to see a heat pump or solar panels working first? See <a href="/home-energy-events">eco open homes and home energy events near you</a>.</p><div class="sources">', 1)
     for rel, txt in pages.items():
         write(rel, txt)
     # nav link on every page

@@ -172,7 +172,7 @@
    "Tunbridge Wells"
   ]
  },
- "_events_note": "events: home-energy events in Sussex and Kent (eco open homes, retrofit talks, council advice sessions). Add ONLY from the organiser's own page, a council site, or the organiser's own booking page. Fields: id, start, end (YYYY-MM-DD), when, title, organiser, town, county, text (plain, no prices), url, checked. Past events drop off automatically.",
+ "_events_note": "events: home-energy events anywhere in the UK (Great Bristol Open Homes, Cambridge Green Homes, Eco Open Houses, Green Open Homes networks, council retrofit events, Transition groups) (eco open homes, retrofit talks, council advice sessions). Add ONLY from the organiser's own page, a council site, or the organiser's own booking page. Fields: id, start, end (YYYY-MM-DD), when, title, organiser, town, county, text (plain, no prices), url, checked. Past events drop off automatically.",
  "events": [],
  "regulars": [
   {
