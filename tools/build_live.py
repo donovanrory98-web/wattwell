@@ -282,6 +282,38 @@ JS = ('<script>document.querySelectorAll(".dl[data-end]").forEach(function(e){va
       'var k=Math.round((t-n)/864e5);if(k<0){e.hidden=true;return}var s=e.textContent;e.textContent=/^in /.test(s)?"in "+k+" days":k+(/left/.test(s)?" days left":" days")})</script>')
 
 
+def events(data, today):
+    """Home-energy events in Sussex and Kent: hub page plus one page per dated event."""
+    out = {}
+    evs = sorted([x for x in data.get("events", []) if d(x["end"]) >= today], key=lambda x: x["start"])
+    for x in evs:
+        ev = {"@context": "https://schema.org", "@type": "Event", "name": x["title"], "startDate": x["start"], "endDate": x["end"],
+              "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+              "location": {"@type": "Place", "name": x["town"], "address": {"@type": "PostalAddress", "addressLocality": x["town"], "addressRegion": x["county"], "addressCountry": "GB"}},
+              "organizer": {"@type": "Organization", "name": x["organiser"], "url": x["url"]}, "description": x["text"], "url": BASE + "/events/" + x["id"]}
+        body = (f'<p>{E(x["text"])}</p><p><b>When:</b> {E(x["when"])}<br><b>Where:</b> {E(x["town"])}, {E(x["county"])}<br><b>Organised by:</b> {E(x["organiser"])}</p>'
+                f'<p><a class="btn" href="{E(x["url"], quote=True)}" rel="noopener">Details and booking from the organiser</a></p>'
+                '<p>Thinking about a heat pump or solar? See <a href="/guides/heat-pumps">heat pumps</a> and <a href="/right-now">grants and deadlines right now</a>.</p>'
+                '<script type="application/ld+json">' + json.dumps(ev, ensure_ascii=False).replace("<", "\\u003c") + '</script>')
+        out[f"events/{x['id']}.html"] = shell(f"/events/{x['id']}", f"{x['title']}, {x['town']} ({short(d(x['start']))}) | Wattwell"[:65],
+            f"{x['title']} in {x['town']}: {x['when']}. {x['text']}"[:158], E(x["title"]), "Home energy event", E(x["when"]), body, "", None,
+            [(x["organiser"], x["url"])], today, "Events")
+    rows = "".join(f'<li><a href="/events/{x["id"]}"><b>{E(x["title"])}</b></a>, {E(x["town"])}: {E(x["when"])}</li>' for x in evs)
+    regs = "".join(f'<h3>{E(r["name"])}</h3><p>{E(r["what"])}</p><p><b>Where:</b> {E(r["where"])}. <b>When:</b> {E(r["usually"])}. <b>Run by:</b> {E(r["organiser"])}.</p>' for r in data.get("regulars", []))
+    faq = [("What is an eco open home?", "A home whose owners have made energy-saving changes, such as insulation, solar panels or a heat pump, and open it for a few hours so visitors can see it working and ask what it cost and how it went."),
+           ("Are these events free?", "The eco open homes and council advice sessions listed here are free, though most ask you to book because places are limited."),
+           ("Who gives free energy advice in Sussex?", "Energise Sussex Coast runs a free advice service in East Sussex, and many councils offer advice or grant checks. See <a href=\"/right-now\">grants and deadlines</a>.")]
+    body = ((f'<h2>Coming up</h2><ul>{rows}</ul>' if evs else '<h2>Coming up</h2><p>No dated events are published yet for the next few months. We add them every weekday as organisers announce them.</p>')
+            + '<h2>Regular events and advice</h2>' + regs
+            + '<p>Running a home-energy event in Sussex or Kent? <a href="/for-installers">Tell us about it</a> and we\'ll add it free.</p>')
+    out["home-energy-events.html"] = shell("/home-energy-events", "Eco Open Homes & Home Energy Events in Sussex and Kent | Wattwell",
+        "Eco open homes, retrofit talks and free energy advice sessions in Sussex and Kent, where you can see heat pumps and solar panels working in real homes.",
+        "Eco open homes and home energy events in Sussex and Kent", "Events",
+        "The best way to judge a heat pump or solar panels is to see them in a neighbour's home and ask what it was really like. Here are the events where you can.",
+        body, "", faq, [(r["src"], r["url"]) for r in data.get("regulars", [])], today, "Events")
+    return out
+
+
 def write(rel, text):
     p = os.path.join(SITE, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -296,6 +328,13 @@ def main():
              "guides/energy-price-cap-january-2027.html": price_cap(data, today),
              "guides/household-energy-payment.html": hep(data, today),
              "guides/vat-on-solar-and-heat-pumps-2027.html": vat(data, today)}
+    evdir = os.path.join(SITE, "events")
+    if os.path.isdir(evdir):
+        for f in os.listdir(evdir):
+            if f.endswith(".html"): os.remove(os.path.join(evdir, f))
+    evpages = events(data, today)
+    pages.update(evpages)
+    pages["right-now.html"] = pages["right-now.html"].replace('<div class="sources">', '<p>Want to see a heat pump or solar panels working first? See <a href="/home-energy-events">eco open homes and home energy events in Sussex and Kent</a>.</p><div class="sources">', 1)
     for rel, txt in pages.items():
         write(rel, txt)
     # nav link on every page
@@ -328,7 +367,7 @@ def main():
     # sitemap
     sp = os.path.join(SITE, "sitemap.xml")
     sm = open(sp, encoding="utf-8").read()
-    for loc in ["/", "/right-now", "/guides/energy-price-cap-january-2027", "/guides/household-energy-payment", "/guides/vat-on-solar-and-heat-pumps-2027"]:
+    for loc in ["/home-energy-events"] + ["/" + k[:-5] for k in evpages if k.startswith("events/")] + ["/", "/right-now", "/guides/energy-price-cap-january-2027", "/guides/household-energy-payment", "/guides/vat-on-solar-and-heat-pumps-2027"]:
         url = BASE + loc
         entry = f"<url><loc>{url}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>"
         pat = re.compile(r"<url>\s*<loc>" + re.escape(url) + r"</loc>.*?</url>", re.S)
