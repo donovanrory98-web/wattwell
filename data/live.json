@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-14",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -173,7 +173,21 @@
   ]
  },
  "_events_note": "events: home-energy events anywhere in the UK (Great Bristol Open Homes, Cambridge Green Homes, Eco Open Houses, Green Open Homes networks, council retrofit events, Transition groups) (eco open homes, retrofit talks, council advice sessions). Add ONLY from the organiser's own page, a council site, or the organiser's own booking page. Fields: id, start, end (YYYY-MM-DD), when, title, organiser, town, county, text (plain, no prices), url, checked. Past events drop off automatically.",
- "events": [],
+ "events": [
+  {
+   "id": "york-energy-saving-home-upgrades-2027-02-06",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Saturday 6 February 2027, 10am to 4.30pm",
+   "title": "Energy-saving home upgrades: 1-day course",
+   "organiser": "York Community Energy",
+   "town": "York",
+   "county": "North Yorkshire",
+   "text": "A full day with eco refurbishment trainer Nick Parsons covering insulation, airtightness, regulations and choosing materials, for anyone in York or North Yorkshire thinking about upgrading their home. Part of the Home Upgrade Champions project, held at Melbourne Terrace Methodist Church. Free for York and North Yorkshire residents, with lunch included. Booking required.",
+   "url": "https://www.tickettailor.com/events/yce/2419412",
+   "checked": "2026-12-14"
+  }
+ ],
  "regulars": [
   {
    "name": "Eco-Open Homes (East Sussex)",
