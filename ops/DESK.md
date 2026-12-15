@@ -22,7 +22,7 @@ Chases to councils, charities and community energy groups about link requests AR
 ## Step 3: links (Tuesdays and Thursdays; up to 6 a run, none 21 Dec to 3 Jan; they count towards the limit)
 Targets anywhere in England: community energy and Transition groups, town and parish council climate and cost-of-living pages, landlord association branches, libraries and retrofit advice services, eco open homes organisers. Not installers, energy suppliers, comparison or lead-gen sites, paid directories, newspapers, link farms. Pages to offer (read them with leadcheck text, ops/WEB.md): /right-now, /guides/household-energy-payment, /guides/energy-price-cap-january-2027, /home-energy-events, /guides/heat-pumps, /guides/boiler-upgrade-scheme, /guides/solar-panels, /guides/home-batteries, /guides/home-energy-jargon, /landlords. Never offer anything in return.
 
-## Step 3b: councils and tourism boards (EVERY weekday run, up to 10, not counted in the 20 first emails; none 21 Dec to 3 Jan)
+## Step 3b: councils and tourism boards (EVERY weekday run, 15 a run, not counted in the 20 first emails; none 21 Dec to 3 Jan)
 Follow ops/COUNCILS.md exactly: public bodies and charities only, address printed on their own site, one ask and one chase each, the email there (it offers a quick call). Add COUNCIL AND TOURISM ASKS and COUNCIL FORMS FOR RORY to the report.
 
 ## Step 4: report
