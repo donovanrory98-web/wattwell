@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -65,6 +65,20 @@
    "src": [
     "GOV.UK",
     "https://www.gov.uk/government/news/100-household-energy-payment-factsheet"
+   ]
+  },
+  {
+   "id": "whd",
+   "start": "2026-12-14",
+   "end": "2027-02-26",
+   "kind": "deadline",
+   "title": "£150 Warm Home Discount: letters arriving now",
+   "body": "Around six million low-income households get £150 off their energy bill this winter. The last letters arrive this week and into January 2027. If your letter asks you to phone the helpline, you must call before 26 February 2027. If you’re not sure whether you qualify, ask your energy supplier.",
+   "who": "Low-income households, including those on means-tested benefits",
+   "link": "/guides/household-energy-payment",
+   "src": [
+    "GOV.UK",
+    "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount"
    ]
   },
   {
@@ -186,6 +200,45 @@
    "text": "A full day with eco refurbishment trainer Nick Parsons covering insulation, airtightness, regulations and choosing materials, for anyone in York or North Yorkshire thinking about upgrading their home. Part of the Home Upgrade Champions project, held at Melbourne Terrace Methodist Church. Free for York and North Yorkshire residents, with lunch included. Booking required.",
    "url": "https://www.tickettailor.com/events/yce/2419412",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "bath-home-energy-advice-drop-in-2027-01-07",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "when": "Thursday 7 January 2027, 11am to 1pm",
+   "title": "Home energy advice drop-in (January)",
+   "organiser": "Bath & North East Somerset Community Energy Network",
+   "town": "Bath",
+   "county": "Somerset",
+   "text": "Drop in at Bath Central Library for free, impartial advice on making your home warmer and reducing your energy costs, from the Community Energy Network partnership whose website is run by Bath & North East Somerset Council.",
+   "url": "https://www.banesenergynetwork.org/energy-at-home",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "bath-home-energy-advice-drop-in-2027-02-04",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "when": "Thursday 4 February 2027, 11am to 1pm",
+   "title": "Home energy advice drop-in (February)",
+   "organiser": "Bath & North East Somerset Community Energy Network",
+   "town": "Bath",
+   "county": "Somerset",
+   "text": "Drop in at Bath Central Library for free, impartial advice on making your home warmer and reducing your energy costs, from the Community Energy Network partnership whose website is run by Bath & North East Somerset Council.",
+   "url": "https://www.banesenergynetwork.org/energy-at-home",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "bath-home-energy-advice-drop-in-2027-03-04",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "when": "Thursday 4 March 2027, 11am to 1pm",
+   "title": "Home energy advice drop-in (March)",
+   "organiser": "Bath & North East Somerset Community Energy Network",
+   "town": "Bath",
+   "county": "Somerset",
+   "text": "Drop in at Bath Central Library for free, impartial advice on making your home warmer and reducing your energy costs, from the Community Energy Network partnership whose website is run by Bath & North East Somerset Council.",
+   "url": "https://www.banesenergynetwork.org/energy-at-home",
+   "checked": "2026-12-15"
   }
  ],
  "regulars": [
