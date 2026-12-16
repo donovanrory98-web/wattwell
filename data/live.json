@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -65,6 +65,20 @@
    "src": [
     "GOV.UK",
     "https://www.gov.uk/government/news/100-household-energy-payment-factsheet"
+   ]
+  },
+  {
+   "id": "hep-letters",
+   "start": "2026-12-16",
+   "end": "2027-01-31",
+   "kind": "date",
+   "title": "£100 Household Energy Payment: letters arriving now",
+   "body": "Eligible households are getting a letter from the government from this week. If you pay council tax by Direct Debit you don’t need to do anything. Around seven million households who don’t pay that way should follow the letter to share their bank details with their council; if you don’t, you’ll still get the £100, but as credit on your council tax account.",
+   "who": "Council tax bands A to D, England",
+   "link": "/guides/household-energy-payment",
+   "src": [
+    "GOV.UK",
+    "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
    ]
   },
   {
@@ -239,6 +253,84 @@
    "text": "Drop in at Bath Central Library for free, impartial advice on making your home warmer and reducing your energy costs, from the Community Energy Network partnership whose website is run by Bath & North East Somerset Council.",
    "url": "https://www.banesenergynetwork.org/energy-at-home",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "cardiff-money-energy-advice-2027-01-12",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "when": "Tuesday 12 January 2027, 9.30am to 12.30pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Riverside Advice, with the British Gas Energy Trust",
+   "town": "Cardiff (St Mellons)",
+   "county": "Cardiff",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at The Hive, St Mellons.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "liverpool-money-energy-advice-2027-01-18",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "when": "Monday 18 January 2027, 10am to 3pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Raise, with the British Gas Energy Trust",
+   "town": "Liverpool (Kirkdale)",
+   "county": "Merseyside",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at the Rotunda, Kirkdale.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "telford-money-energy-advice-2027-01-28",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thursday 28 January 2027, 10am to 2pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Marches Energy Advice, with the British Gas Energy Trust",
+   "town": "Telford (Wellington)",
+   "county": "Shropshire",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at Wellington Library.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "hackney-energy-advice-ridley-road-2027-01-29",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "when": "Friday 29 January 2027, 9am to 1pm",
+   "title": "Energy saving advice at Ridley Road Market",
+   "organiser": "National Energy Action, listed by Hackney Council",
+   "town": "Hackney (Dalston)",
+   "county": "London",
+   "text": "A free energy saving advice session from National Energy Action at Ridley Road Market, near St Mark’s Rise. You don’t need to book. This is the last monthly market session in Hackney Council’s current list.",
+   "url": "https://hackney.gov.uk/energy-saving-advice-sessions",
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "edinburgh-money-energy-advice-2027-01-30",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Saturday 30 January 2027, 11am to 2pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Citizens Advice Edinburgh, with the British Gas Energy Trust",
+   "town": "Edinburgh (Leith)",
+   "county": "Edinburgh",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at Leith Community Centre.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "newcastle-money-energy-advice-2027-02-17",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "when": "Wednesday 17 February 2027, 2pm to 5pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Newcastle Foodbank, with the British Gas Energy Trust",
+   "town": "Newcastle upon Tyne (Benwell)",
+   "county": "Tyne and Wear",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at St James Church, Benwell Lane.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-16"
   }
  ],
  "regulars": [
