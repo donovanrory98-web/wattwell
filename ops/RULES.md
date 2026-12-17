@@ -2,11 +2,23 @@
 
 LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
 
+## PAGE RULES (17 Dec 2026, Rory: "massively improve the 5 websites so they look much more appealing and have much more data which is unique and SEO friendly")
+Every agent that changes this site follows these. They override any older instruction about creating pages.
+1. Never create thin pages: no town pages, no "near <town>" pages, no page per event or open day. Events and open days go only into the data file; the build turns them into one calendar page.
+2. No placeholder text anywhere ("we're checking", "to follow", "still confirming", "not stated", "TBC", "ask the venue" as an answer). If a fact is unknown, leave the field out.
+3. No FAQ structured data (Google retired FAQ rich results in 2026). Plain questions with real answers on the page are fine.
+4. No stock photos standing in for a real place, and no snow, lights or other seasonal decoration code. Real photos only with the owner's permission and a credit line.
+5. Facts only from the business itself, its official register, or named official statistics with the date. Never invent or estimate a figure.
+6. Don't hand-edit generated pages: change the data file or the build script, run the build, check two pages, then push once.
+7. Official data lives in data/official/: bus_councils.csv and bus_national.json. When DESNZ publishes the monthly Boiler Upgrade Scheme statistics (around the third Thursday) or Ofgem updates its monthly scheme page, update those files from the official tables and run tools/build_data.py then tools/theme.py. Never type a figure that isn't in the official file.
+8. Header and footer come from tools/theme.py. Don't edit them in page files; change theme.py.
+9. Events go into data/live.json only; build_live.py lists them on /home-energy-events (no page per event).
+
 These apply to every agent working on Wattwell (https://www.wattwell.co.uk). Rory wrote or approved each one.
 
 1. Never mention JPMorgan or any employer. Never include a phone number. No surname: sign off as "Rory".
 2. NO MONEY IN OUTREACH (Rory, 16 Dec 2026, overrides every template and older rule): first emails, chases and council or tourism asks never mention money at all. No 'free', 'no cost', 'nothing to pay' or 'free listing' in any subject or body. Delete the old free line wherever a template still has it. Tone: warm, friendly and happy, like someone who genuinely wants to help their business or their visitors. Only if someone ASKS whether it costs anything, reply: "There's no cost at all, I just want to help people find you."
-   Money: never mention prices, fees, paid, featured or premium listings, advertising, commission, affiliates, introductions or partnerships. The only money line: "" Never say it's a hobby, that Rory isn't charging, or that it will always be free. Any money question beyond "is it free?": draft for Rory.
+   Money: never mention prices, fees, paid, featured or premium listings, advertising, commission, affiliates, introductions or partnerships. The only money line, and only if someone asks whether it costs anything: "There's no cost at all, I just want to help people find you." Never say it's a hobby, that Rory isn't charging, or that it will always be free. Any money question beyond "is it free?": draft for Rory.
 3. Email only addresses printed on the business's or organisation's own website (note the page). Never guess. Never reuse a bounced address. Skip personal-provider addresses (gmail, hotmail, outlook, yahoo, btinternet, icloud and the like) for first emails.
 4. PECR: first emails and chases ONLY to limited companies or LLPs (name ends Ltd, Limited or LLP, or their website or Companies House search at find-and-update.company-information.service.gov.uk shows a company number). Link requests may also go to councils, charities, clubs and community groups. Sole traders and partnerships get nothing: list them under SOLE TRADERS, NOT EMAILED.
 5. Facts only from the business's own website, its official register entry, or what it told us in writing. Never publish a home address, postcode or private person's name as a location.

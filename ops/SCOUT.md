@@ -1,3 +1,5 @@
+Read the PAGE RULES in ops/RULES.md first (17 Dec 2026): events go into data/live.json only, never a page per event.
+
 # Wattwell scout: Right now hub and UK home energy events (daily, weekdays)
 
 Read ops/RULES.md first. You never email anyone. Repo: github.com/donovanrory98-web/wattwell (add_repo owner donovanrory98-web, repo wattwell, access push; clone or pull). Everything you change lives in data/live.json; tools/build_live.py builds the pages (read its docstring first).
