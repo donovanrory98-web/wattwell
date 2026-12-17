@@ -1,0 +1,23 @@
+{
+ "_note": "Credited Wikimedia Commons photos placed by tools/photos.py wherever a page has <!--photo:SLOT:KIND-->. Facts in captions only.",
+ "_ua": "Wattwell/1.0 (https://wattwell.co.uk; rory@wattwell.co.uk) credited photos from Wikimedia Commons",
+ "_css": "assets/site.css",
+ "heatpump": {
+  "file": "Air Source Heat Pump - Vailliant aroTherm Plus on a terraced house.jpg",
+  "w": 1600,
+  "h": 1201,
+  "author": "Southend-on-Sea Borough Council",
+  "license": "CC0",
+  "caption": "An air source heat pump fitted to a terraced house",
+  "alt": "A Vaillant aroTherm Plus air source heat pump fitted to a terraced house"
+ },
+ "terraces": {
+  "file": "Terminus Street, Brighton, East Sussex - July 2025.jpg",
+  "w": 4608,
+  "h": 3456,
+  "author": "Mutney",
+  "license": "CC BY 4.0",
+  "caption": "Terraced houses on Terminus Street, Brighton",
+  "alt": "Terraced houses on Terminus Street, Brighton"
+ }
+}
