@@ -1,4 +1,6 @@
 ## Email account
+
+LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
 All Wattwell mail goes through the Composio Gmail account "portfolio" (id gmail_tret-talbot), sending as rory@wattwell.co.uk. COMPOSIO_SEARCH_TOOLS (session generate_id true) once, then COMPOSIO_MULTI_EXECUTE_TOOL with account "gmail_tret-talbot": GMAIL_FETCH_EMAILS, GMAIL_SEND_EMAIL (from_email "rory@wattwell.co.uk", include_signature false, plain text, bcc ["wattwellguide@gmail.com"]), GMAIL_SEND_EMAIL with subject "Re: <thread subject>" (never GMAIL_REPLY_TO_THREAD: it shows Rory's surname; see ops/WEB.md), GMAIL_CREATE_EMAIL_DRAFT (first line "[NEEDS RORY: reason]"). The sender name shows as "Rory".
 That inbox also holds the other sites' mail. Only touch mail sent to or from rory@wattwell.co.uk: queries like "to:rory@wattwell.co.uk newer_than:3d" and "from:rory@wattwell.co.uk". Never use the built-in Gmail tools.
 Old threads that started from wattwellguide@gmail.com stay there: reply and chase in that thread from that account (Composio account id gmail_strany-bena). Check both inboxes every run.
