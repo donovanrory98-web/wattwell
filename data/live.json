@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -331,6 +331,84 @@
    "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at St James Church, Benwell Lane.",
    "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
    "checked": "2026-12-16"
+  },
+  {
+   "id": "glasgow-money-energy-advice-2027-02-15",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "when": "Monday 15 February 2027, 10am to 2pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "FARE Scotland, with the British Gas Energy Trust",
+   "town": "Glasgow (Easterhouse)",
+   "county": "Glasgow",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at FARE Scotland, Bannatyne House.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cardiff-ely-money-energy-advice-2027-02-09",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "when": "Tuesday 9 February 2027, 10am to 1pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Riverside Advice, with the British Gas Energy Trust",
+   "town": "Cardiff (Ely)",
+   "county": "Cardiff",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at the St Vincent Centre, Ely.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "telford-centre-money-energy-advice-2027-02-18",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "when": "Thursday 18 February 2027, 9am to 6pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Marches Energy Advice, with the British Gas Energy Trust",
+   "town": "Telford",
+   "county": "Shropshire",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at Telford Centre.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cardiff-money-energy-advice-2027-02-23",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "when": "Tuesday 23 February 2027, 9.30am to 12.30pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Riverside Advice, with the British Gas Energy Trust",
+   "town": "Cardiff (St Mellons)",
+   "county": "Cardiff",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at The Hive, St Mellons.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "telford-madeley-money-energy-advice-2027-02-24",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "when": "Wednesday 24 February 2027, 10am to 2pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Marches Energy Advice, with the British Gas Energy Trust",
+   "town": "Telford (Madeley)",
+   "county": "Shropshire",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at Madeley Anstice.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "cardiff-money-energy-advice-2027-03-09",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "when": "Tuesday 9 March 2027, 9.30am to 12.30pm",
+   "title": "Money and energy advice drop-in",
+   "organiser": "Riverside Advice, with the British Gas Energy Trust",
+   "town": "Cardiff (St Mellons)",
+   "county": "Cardiff",
+   "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at The Hive, St Mellons.",
+   "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
+   "checked": "2026-12-17"
   }
  ],
  "regulars": [
