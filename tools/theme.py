@@ -61,6 +61,8 @@ def run():
                       '<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>')
         s = re.sub(r'<meta name="theme-color" content="[^"]*">', '<meta name="theme-color" content="#13203A">', s)
         s = s.replace("Photographs from Unsplash, credited on each page.", "")
+        s = re.sub(r"<h1>(.*?)</h1>", lambda m: "<h1>" + re.sub(r"</?em>", "", m.group(1)) + "</h1>", s, count=1, flags=re.S)
+        s = re.sub(r'<p class="kicker">([^<]*)</p>', lambda m: '<p class="kicker">' + m.group(1).replace(" · ", ": ") + "</p>", s)
         s = re.sub(r'<figure class="xph">.*?</figure>', "", s, flags=re.S)
         s = re.sub(r'<picture>(?:(?!</picture>).)*unsplash(?:(?!</picture>).)*</picture>', "", s, flags=re.S)
         s = re.sub(r'<img[^>]*images\.unsplash\.com[^>]*>', "", s)
