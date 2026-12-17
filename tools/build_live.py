@@ -52,7 +52,7 @@ def shell(path, title, desc, h1, kicker, lede, body, aside, faq, sources, today,
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Wattwell", "item": BASE + "/"},
               {"@type": "ListItem", "position": 2, "name": crumb, "item": url}]}]
-    if faq:
+    if False:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}} for q, a in faq]})
     scripts = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("<", "\\u003c") + "</script>" for x in ld)
@@ -105,7 +105,7 @@ def right_now(data, today):
             when = f"Until {nice(e)}"
             badge = days_html(e, today)
         rows.append((key, f'<li class="lv {it["kind"]}"><p class="when">{E(when)} {badge}</p><h3><a href="{it["link"]}">{E(it["title"])}</a></h3>'
-                          f'<p>{E(it["body"])}</p><p class="who">For: {E(it["who"])} · Source: <a href="{E(it["src"][1], quote=True)}" rel="noopener">{E(it["src"][0])}</a></p></li>'))
+                          f'<p>{E(it["body"])}</p><p class="who">For: {E(it["who"])}. Source: <a href="{E(it["src"][1], quote=True)}" rel="noopener">{E(it["src"][0])}</a></p></li>'))
     rows.sort(key=lambda r: r[0])
     body = ("<p>Everything that changes what heating, solar or a battery costs you this winter, soonest first. "
             "Each line links to the official source, and we check them every weekday.</p>"
@@ -129,7 +129,7 @@ def right_now(data, today):
             seen.add(u); uniq.append((t, u))
     return shell("/right-now", f"Home Energy Grants & Deadlines Right Now ({today:%B %Y})",
                  "Heat pump grants, 0% VAT on solar, the January 2027 price cap and the £100 energy payment: every deadline for Sussex and Kent homes, checked every weekday.",
-                 "Grants, deals and deadlines <em>right now</em>", "Live · Checked every weekday",
+                 "Grants, deals and deadlines right now", "Checked every weekday",
                  "What’s open, what’s ending and what’s about to change for home energy in Sussex and Kent.",
                  body, aside, faq, uniq, today, "Right now")
 
@@ -185,7 +185,7 @@ def price_cap(data, today):
            ("Is a heat pump cheaper to run than a gas boiler in 2027?", f"At the January 2027 rates, our estimate is that a heat pump with a seasonal efficiency of 3.5 costs about {money(b_now - hp(3.5, c['elec_p']))} a year less than a 90% efficient gas boiler in a typical home, once you drop the gas standing charge. It depends on your home and the design.")]
     return shell("/guides/energy-price-cap-january-2027", "Energy Price Cap January 2027: Heat Pump vs Gas Costs",
                  f"The price cap rises {c['rise_pct']}% to £{c['typical_dd']:,} from 1 January 2027. New unit rates, and what a year of heating costs with a heat pump vs a gas boiler.",
-                 "The January 2027 price cap, <em>and your heating</em>", "Guide · Bills", "What the new rates mean if you’re weighing up a heat pump, solar panels or a battery.",
+                 "The January 2027 price cap and your heating", "Bills", "What the new rates mean if you’re weighing up a heat pump, solar panels or a battery.",
                  body, aside, faq, c["src"], today, "Energy price cap January 2027")
 
 
@@ -212,7 +212,7 @@ def hep(data, today):
            ("Do I need to apply for the £100 payment?", "Usually not if you pay council tax by Direct Debit. Otherwise your council will tell you what to do. Never give bank details to anyone who contacts you unexpectedly.")]
     return shell("/guides/household-energy-payment", "£100 Household Energy Payment: Sussex & Kent Guide",
                  "Who gets the £100 Household Energy Payment from 4 January 2027, how councils in Sussex and Kent pay it, and how to avoid scams.",
-                 "The £100 energy payment, <em>for Sussex and Kent</em>", "Guide · Bills", "Who qualifies, when it arrives and which council pays it.",
+                 "The £100 Household Energy Payment, explained", "Bills", "Who qualifies, when it arrives and which council pays it.",
                  body, aside, faq, [("GOV.UK: £100 Household Energy Payment factsheet", "https://www.gov.uk/government/news/100-household-energy-payment-factsheet"),
                                     ("GOV.UK: Find your local council", "https://www.gov.uk/find-local-council")], today, "£100 energy payment")
 
@@ -240,7 +240,7 @@ def vat(data, today):
            ("Do heat pumps have VAT?", "Installing an air or ground source heat pump in a home is zero-rated until 31 March 2027, then 5%.")]
     return shell("/guides/vat-on-solar-and-heat-pumps-2027", "0% VAT on Solar & Heat Pumps Ends 31 March 2027",
                  "Installing solar panels, batteries and heat pumps is VAT-free until 31 March 2027, then 5%. What's covered, what it adds to a quote, and why to start now.",
-                 "0% VAT on solar and heat pumps <em>ends 31 March 2027</em>", "Guide · Deadlines", "What’s covered, what 5% would add, and why January is the time to get quotes.",
+                 "0% VAT on solar and heat pumps ends 31 March 2027", "Deadlines", "What’s covered, what 5% would add, and why January is the time to get quotes.",
                  body, aside, faq, [("HMRC: VAT on energy-saving materials and heating equipment (Notice 708/6)", "https://www.gov.uk/guidance/vat-on-energy-saving-materials-and-heating-equipment-notice-7086"),
                                     ("HMRC: VAT rates for energy-saving materials (VENSAV2083)", "https://www.gov.uk/hmrc-internal-manuals/vat-energy-saving-materials-and-grant-funded-heating-supplies/vensav2083")], today, "0% VAT deadline")
 
@@ -265,16 +265,16 @@ def strip(data, today):
 
 CSS = """
 /* live:start */
-.upd{font-size:.86rem;color:var(--ink-3,#556);margin-top:6px}
-ol.live{list-style:none;padding:0;margin:18px 0;display:grid;gap:14px}
-ol.live li{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--brick);border-radius:14px;padding:16px 18px}
-ol.live li.deadline{border-left-color:#d4542f}ol.live li.saving{border-left-color:#1d4d39}ol.live li.ongoing{border-left-color:#ffc43d}
-ol.live h3{margin:4px 0 6px;font-size:1.15rem}ol.live p{margin:0 0 6px}.live .when{font-weight:700;font-size:.9rem}
-.live .who{font-size:.85rem;color:var(--ink-3,#556)}
-.dl{display:inline-block;background:#ffe9a8;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700;margin-left:6px;font-variant-numeric:tabular-nums}
-.rnow .rns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
-.rn{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;color:inherit;text-decoration:none}
-.rn:hover{border-color:var(--brick)}.rn b.dl{margin:0;align-self:flex-start;font-size:1.05rem}.rn span{font-weight:700;line-height:1.3}.rn small{color:var(--ink-3,#556)}
+.upd{font-size:.86rem;color:var(--ink-3);margin-top:6px}
+ol.live{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px}
+ol.live li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--alert);padding:16px 18px}
+ol.live li.deadline{border-left-color:var(--alert)}ol.live li.saving{border-left-color:var(--ink)}ol.live li.ongoing{border-left-color:var(--amber)}
+ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .when{font-weight:700;font-size:.9rem}
+.live .who{font-size:.85rem;color:var(--ink-3)}
+.dl{display:inline-block;background:var(--amber-tint);padding:1px 8px;font-size:.8rem;font-weight:700;margin-left:6px;font-variant-numeric:tabular-nums}
+.rnow .rns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin:18px 0;border:1px solid var(--line);border-left:0}
+.rn{display:flex;flex-direction:column;gap:4px;background:var(--card);border-left:1px solid var(--line);padding:16px;color:inherit;text-decoration:none}
+.rn:hover{background:var(--wash)}.rn b.dl{margin:0;align-self:flex-start;font-size:1rem}.rn span{font-weight:700;line-height:1.3}.rn small{color:var(--ink-3)}
 /* live:end */
 """
 
@@ -295,10 +295,10 @@ def events(data, today):
                 f'<p><a class="btn" href="{E(x["url"], quote=True)}" rel="noopener">Details and booking from the organiser</a></p>'
                 '<p>Thinking about a heat pump or solar? See <a href="/guides/heat-pumps">heat pumps</a> and <a href="/right-now">grants and deadlines right now</a>.</p>'
                 '<script type="application/ld+json">' + json.dumps(ev, ensure_ascii=False).replace("<", "\\u003c") + '</script>')
-        out[f"events/{x['id']}.html"] = shell(f"/events/{x['id']}", f"{x['title']}, {x['town']} ({short(d(x['start']))}) | Wattwell"[:65],
+        if False: out[f"events/{x['id']}.html"] = shell(f"/events/{x['id']}", f"{x['title']}, {x['town']} ({short(d(x['start']))}) | Wattwell"[:65],
             f"{x['title']} in {x['town']}: {x['when']}. {x['text']}"[:158], E(x["title"]), "Home energy event", E(x["when"]), body, "", None,
             [(x["organiser"], x["url"])], today, "Events")
-    rows = "".join(f'<li><a href="/events/{x["id"]}"><b>{E(x["title"])}</b></a>, {E(x["town"])}: {E(x["when"])}</li>' for x in evs)
+    rows = "".join(f'<li><b>{E(x["title"])}</b>, {E(x["town"])} ({E(x["county"])}): {E(x["when"])}. {E(x["text"])} <a href="{E(x["url"], quote=True)}" rel="noopener">Details from {E(x["organiser"])}</a></li>' for x in evs)
     regs = "".join(f'<h3>{E(r["name"])}</h3><p>{E(r["what"])}</p><p><b>Where:</b> {E(r["where"])}. <b>When:</b> {E(r["usually"])}. <b>Run by:</b> {E(r["organiser"])}.</p>' for r in data.get("regulars", []))
     faq = [("What is an eco open home?", "A home whose owners have made energy-saving changes, such as insulation, solar panels or a heat pump, and open it for a few hours so visitors can see it working and ask what it cost and how it went."),
            ("Are these events free?", "The eco open homes and council advice sessions listed here are free, though most ask you to book because places are limited."),

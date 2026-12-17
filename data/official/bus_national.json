@@ -1,0 +1,473 @@
+{
+ "sources": {
+  "bus_stats": {
+   "name": "Boiler Upgrade Scheme statistics, October 2026 (DESNZ, Official Statistics)",
+   "url": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-october-2026",
+   "file": "https://assets.publishing.service.gov.uk/media/6b05a2c4f3003ae7fcc035e8/Boiler_Upgrade_Scheme_BUS_Statistics_October_2026.xlsx",
+   "period": "23 May 2022 to 31 October 2026 (council table to 30 September 2026)",
+   "checked": "17 December 2026"
+  },
+  "ofgem_update": {
+   "name": "BUS monthly scheme update (Ofgem)",
+   "url": "https://www.ofgem.gov.uk/publications/bus-monthly-scheme-update",
+   "last_updated": "8 December 2026",
+   "period": "23 May 2022 to 31 October 2026",
+   "checked": "17 December 2026"
+  },
+  "ofgem_grants": {
+   "name": "Boiler Upgrade Scheme (Ofgem)",
+   "url": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme",
+   "checked": "17 December 2026"
+  },
+  "census_ts046": {
+   "name": "Census 2021, TS046 Central heating (ONS, via Nomis)",
+   "url": "https://www.nomisweb.co.uk/datasets/c2021ts046",
+   "checked": "17 December 2026"
+  }
+ },
+ "grants": [
+  {
+   "amount": 9000,
+   "what": "Air-to-water or ground source heat pump in an eligible off-gas-grid home",
+   "until": "31 March 2027"
+  },
+  {
+   "amount": 7500,
+   "what": "Air-to-water, ground source or water source heat pump"
+  },
+  {
+   "amount": 5000,
+   "what": "Biomass boiler"
+  },
+  {
+   "amount": 2500,
+   "what": "Air-to-air heat pump (homes only)"
+  }
+ ],
+ "ofgem": {
+  "voucher_applications": 187655,
+  "vouchers_issued": 119201,
+  "value_vouchers_issued": 865837500,
+  "redemption_applications": 107411,
+  "vouchers_redeemed": 106430,
+  "grants_paid": 765781500,
+  "spent_by_year": {
+   "2022/23": 50009000,
+   "2023/24": 88330500,
+   "2024/25": 188747500,
+   "2025/26": 232232500
+  },
+  "remaining_2026_27": 119889500,
+  "remaining_note": "Includes an additional \u00a3120 million made available on 5 November 2026. Ofgem says the remaining figure moves as vouchers expire or are returned."
+ },
+ "status_to_oct26": {
+  "voucher_applications": 175160,
+  "vouchers_issued": 139840,
+  "redemption_applications": 103335,
+  "redemptions_paid": 101742,
+  "by_tech_paid": {
+   "Air-to-water heat pumps": 99651,
+   "Ground source heat pumps": 1625,
+   "Shared ground loop": 37,
+   "Biomass boilers": 429,
+   "Air-to-air heat pumps": 0
+  }
+ },
+ "fuel_displaced_ashp": {
+  "Gas": 55586,
+  "Oil": 18033,
+  "None (new or no previous system)": 11556,
+  "Direct electric": 9613,
+  "LPG": 3144,
+  "Coal": 950,
+  "Other": 739,
+  "Unknown": 30
+ },
+ "gas_grid_ashp": {
+  "On gas grid": 61529,
+  "Off gas grid": 38122
+ },
+ "monthly": [
+  {
+   "month": "May 2022",
+   "applications": 1122,
+   "vouchers_issued": 17
+  },
+  {
+   "month": "Jun 2022",
+   "applications": 1577,
+   "vouchers_issued": 834
+  },
+  {
+   "month": "Jul 2022",
+   "applications": 1668,
+   "vouchers_issued": 2046
+  },
+  {
+   "month": "Aug 2022",
+   "applications": 1390,
+   "vouchers_issued": 1486
+  },
+  {
+   "month": "Sep 2022",
+   "applications": 1516,
+   "vouchers_issued": 1205
+  },
+  {
+   "month": "Oct 2022",
+   "applications": 1646,
+   "vouchers_issued": 1479
+  },
+  {
+   "month": "Nov 2022",
+   "applications": 1666,
+   "vouchers_issued": 1669
+  },
+  {
+   "month": "Dec 2022",
+   "applications": 924,
+   "vouchers_issued": 1143
+  },
+  {
+   "month": "Jan 2023",
+   "applications": 1472,
+   "vouchers_issued": 1181
+  },
+  {
+   "month": "Feb 2023",
+   "applications": 1321,
+   "vouchers_issued": 1211
+  },
+  {
+   "month": "Mar 2023",
+   "applications": 1466,
+   "vouchers_issued": 1461
+  },
+  {
+   "month": "Apr 2023",
+   "applications": 1233,
+   "vouchers_issued": 1064
+  },
+  {
+   "month": "May 2023",
+   "applications": 1432,
+   "vouchers_issued": 1258
+  },
+  {
+   "month": "Jun 2023",
+   "applications": 1485,
+   "vouchers_issued": 1306
+  },
+  {
+   "month": "Jul 2023",
+   "applications": 1520,
+   "vouchers_issued": 1358
+  },
+  {
+   "month": "Aug 2023",
+   "applications": 1419,
+   "vouchers_issued": 1159
+  },
+  {
+   "month": "Sep 2023",
+   "applications": 1231,
+   "vouchers_issued": 1145
+  },
+  {
+   "month": "Oct 2023",
+   "applications": 3355,
+   "vouchers_issued": 1557
+  },
+  {
+   "month": "Nov 2023",
+   "applications": 2557,
+   "vouchers_issued": 3019
+  },
+  {
+   "month": "Dec 2023",
+   "applications": 1378,
+   "vouchers_issued": 1443
+  },
+  {
+   "month": "Jan 2024",
+   "applications": 2046,
+   "vouchers_issued": 1662
+  },
+  {
+   "month": "Feb 2024",
+   "applications": 2317,
+   "vouchers_issued": 1868
+  },
+  {
+   "month": "Mar 2024",
+   "applications": 2138,
+   "vouchers_issued": 1933
+  },
+  {
+   "month": "Apr 2024",
+   "applications": 2380,
+   "vouchers_issued": 1796
+  },
+  {
+   "month": "May 2024",
+   "applications": 2987,
+   "vouchers_issued": 2418
+  },
+  {
+   "month": "Jun 2024",
+   "applications": 2689,
+   "vouchers_issued": 2220
+  },
+  {
+   "month": "Jul 2024",
+   "applications": 3047,
+   "vouchers_issued": 2832
+  },
+  {
+   "month": "Aug 2024",
+   "applications": 2890,
+   "vouchers_issued": 2501
+  },
+  {
+   "month": "Sep 2024",
+   "applications": 3223,
+   "vouchers_issued": 2703
+  },
+  {
+   "month": "Oct 2024",
+   "applications": 3857,
+   "vouchers_issued": 3445
+  },
+  {
+   "month": "Nov 2024",
+   "applications": 3239,
+   "vouchers_issued": 2810
+  },
+  {
+   "month": "Dec 2024",
+   "applications": 2844,
+   "vouchers_issued": 2574
+  },
+  {
+   "month": "Jan 2025",
+   "applications": 3661,
+   "vouchers_issued": 3073
+  },
+  {
+   "month": "Feb 2025",
+   "applications": 3567,
+   "vouchers_issued": 3148
+  },
+  {
+   "month": "Mar 2025",
+   "applications": 4028,
+   "vouchers_issued": 3470
+  },
+  {
+   "month": "Apr 2025",
+   "applications": 3673,
+   "vouchers_issued": 3250
+  },
+  {
+   "month": "May 2025",
+   "applications": 3700,
+   "vouchers_issued": 3304
+  },
+  {
+   "month": "Jun 2025",
+   "applications": 3715,
+   "vouchers_issued": 3459
+  },
+  {
+   "month": "Jul 2025",
+   "applications": 3853,
+   "vouchers_issued": 3057
+  },
+  {
+   "month": "Aug 2025",
+   "applications": 3401,
+   "vouchers_issued": 2909
+  },
+  {
+   "month": "Sep 2025",
+   "applications": 4089,
+   "vouchers_issued": 3640
+  },
+  {
+   "month": "Oct 2025",
+   "applications": 4022,
+   "vouchers_issued": 3528
+  },
+  {
+   "month": "Nov 2025",
+   "applications": 5328,
+   "vouchers_issued": 4125
+  },
+  {
+   "month": "Dec 2025",
+   "applications": 2686,
+   "vouchers_issued": 2863
+  },
+  {
+   "month": "Jan 2026",
+   "applications": 3264,
+   "vouchers_issued": 2592
+  },
+  {
+   "month": "Feb 2026",
+   "applications": 3632,
+   "vouchers_issued": 2930
+  },
+  {
+   "month": "Mar 2026",
+   "applications": 4517,
+   "vouchers_issued": 3777
+  },
+  {
+   "month": "Apr 2026",
+   "applications": 4406,
+   "vouchers_issued": 3484
+  },
+  {
+   "month": "May 2026",
+   "applications": 4411,
+   "vouchers_issued": 3220
+  },
+  {
+   "month": "Jun 2026",
+   "applications": 4512,
+   "vouchers_issued": 3583
+  },
+  {
+   "month": "Jul 2026",
+   "applications": 8150,
+   "vouchers_issued": 4203
+  },
+  {
+   "month": "Aug 2026",
+   "applications": 7486,
+   "vouchers_issued": 5903
+  },
+  {
+   "month": "Sep 2026",
+   "applications": 9738,
+   "vouchers_issued": 6298
+  },
+  {
+   "month": "Oct 2026",
+   "applications": 14286,
+   "vouchers_issued": 8221
+  }
+ ],
+ "ashp_cost_by_quarter": [
+  {
+   "quarter": "2022 Q2",
+   "median": 13182,
+   "lower_quartile": 10913,
+   "upper_quartile": 15205
+  },
+  {
+   "quarter": "2022 Q3",
+   "median": 12860,
+   "lower_quartile": 10976,
+   "upper_quartile": 15000
+  },
+  {
+   "quarter": "2022 Q4",
+   "median": 12969,
+   "lower_quartile": 10794,
+   "upper_quartile": 15132
+  },
+  {
+   "quarter": "2023 Q1",
+   "median": 13256,
+   "lower_quartile": 10880,
+   "upper_quartile": 15800
+  },
+  {
+   "quarter": "2023 Q2",
+   "median": 13400,
+   "lower_quartile": 11056,
+   "upper_quartile": 15940
+  },
+  {
+   "quarter": "2023 Q3",
+   "median": 13495,
+   "lower_quartile": 11190,
+   "upper_quartile": 15995
+  },
+  {
+   "quarter": "2023 Q4",
+   "median": 13600,
+   "lower_quartile": 11200,
+   "upper_quartile": 16170
+  },
+  {
+   "quarter": "2024 Q1",
+   "median": 13000,
+   "lower_quartile": 10731,
+   "upper_quartile": 15778
+  },
+  {
+   "quarter": "2024 Q2",
+   "median": 12800,
+   "lower_quartile": 10385,
+   "upper_quartile": 15500
+  },
+  {
+   "quarter": "2024 Q3",
+   "median": 12599,
+   "lower_quartile": 10313,
+   "upper_quartile": 15300
+  },
+  {
+   "quarter": "2024 Q4",
+   "median": 12500,
+   "lower_quartile": 10177,
+   "upper_quartile": 15199
+  },
+  {
+   "quarter": "2025 Q1",
+   "median": 12082,
+   "lower_quartile": 9835,
+   "upper_quartile": 15000
+  },
+  {
+   "quarter": "2025 Q2",
+   "median": 12500,
+   "lower_quartile": 10029,
+   "upper_quartile": 15246
+  },
+  {
+   "quarter": "2025 Q3",
+   "median": 13000,
+   "lower_quartile": 10863,
+   "upper_quartile": 15580
+  },
+  {
+   "quarter": "2025 Q4",
+   "median": 13437,
+   "lower_quartile": 11459,
+   "upper_quartile": 16030
+  },
+  {
+   "quarter": "2026 Q1",
+   "median": 13103,
+   "lower_quartile": 11348,
+   "upper_quartile": 15789
+  },
+  {
+   "quarter": "2026 Q2",
+   "median": 12900,
+   "lower_quartile": 11125,
+   "upper_quartile": 15636
+  },
+  {
+   "quarter": "2026 Q3",
+   "median": 12826,
+   "lower_quartile": 10717,
+   "upper_quartile": 15461
+  }
+ ],
+ "council_table_total": 96185
+}
