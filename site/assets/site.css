@@ -256,3 +256,7 @@ ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .wh
 .rn{display:flex;flex-direction:column;gap:4px;background:var(--card);border-left:1px solid var(--line);padding:16px;color:inherit;text-decoration:none}
 .rn:hover{background:var(--wash)}.rn b.dl{margin:0;align-self:flex-start;font-size:1rem}.rn span{font-weight:700;line-height:1.3}.rn small{color:var(--ink-3)}
 /* live:end */
+
+/* landlord enquiry form */
+.ll-form{max-width:560px;display:grid;gap:4px;margin:1.2em 0 2em}
+.ll-form input:not([type=checkbox]),.ll-form select,.ll-form textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:#fff}
