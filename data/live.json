@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-21",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -409,6 +409,45 @@
    "text": "A free drop-in money and energy advice event run with the British Gas Energy Trust. Speak to local experts about money, energy bills or energy debt, whatever your supplier, pick up practical tips and items to help you save energy, and check you’re getting all the benefits and support you’re entitled to. No need to book. Held at The Hive, St Mellons.",
    "url": "https://britishgasenergytrust.org.uk/energy-advice-events/",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "cambridge-retrofit-hub-energy-advice-2027-01-16",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "when": "Saturday 16 January 2027, 9am to 12pm",
+   "title": "Home energy advice stall",
+   "organiser": "Cambridge Retrofit Hub",
+   "town": "Cambridge",
+   "county": "Cambridgeshire",
+   "text": "A free home energy advice stall run by Cambridge Retrofit Hub alongside the Cambridge Room Repair Cafe. Home energy advisors talk you through ways to make your home more comfortable, healthier and more energy efficient, from sealing draughts, understanding heating controls and avoiding mould to loft insulation, air source heat pumps or a full retrofit. Tenants and landlords are welcome as well as homeowners. No need to book. At The Cambridge Room, Unit 57, The Grafton Centre.",
+   "url": "https://www.cambridgeretrofithub.org/training-and-events",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "cambridge-retrofit-hub-energy-advice-2027-02-06",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Saturday 6 February 2027, 9am to 12pm",
+   "title": "Home energy advice stall",
+   "organiser": "Cambridge Retrofit Hub",
+   "town": "Cambridge",
+   "county": "Cambridgeshire",
+   "text": "A free home energy advice stall run by Cambridge Retrofit Hub alongside the Cambridge Room Repair Cafe. Home energy advisors talk you through ways to make your home more comfortable, healthier and more energy efficient, from sealing draughts, understanding heating controls and avoiding mould to loft insulation, air source heat pumps or a full retrofit. Tenants and landlords are welcome as well as homeowners. No need to book. At The Cambridge Room, Unit 57, The Grafton Centre.",
+   "url": "https://www.cambridgeretrofithub.org/training-and-events",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "cambridge-retrofit-hub-energy-advice-2027-02-20",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "when": "Saturday 20 February 2027, 9am to 12pm",
+   "title": "Home energy advice stall",
+   "organiser": "Cambridge Retrofit Hub",
+   "town": "Cambridge",
+   "county": "Cambridgeshire",
+   "text": "A free home energy advice stall run by Cambridge Retrofit Hub alongside the Cambridge Room Repair Cafe. Home energy advisors talk you through ways to make your home more comfortable, healthier and more energy efficient, from sealing draughts, understanding heating controls and avoiding mould to loft insulation, air source heat pumps or a full retrofit. Tenants and landlords are welcome as well as homeowners. No need to book. At The Cambridge Room, Unit 57, The Grafton Centre.",
+   "url": "https://www.cambridgeretrofithub.org/training-and-events",
+   "checked": "2026-12-21"
   }
  ],
  "regulars": [
