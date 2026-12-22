@@ -8,7 +8,7 @@ SITE = pathlib.Path(__file__).resolve().parent.parent / "site"
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#13203A"/>'
         '<path d="M7 21.5a9 9 0 0 1 18 0" fill="none" stroke="#F2A900" stroke-width="2.6" stroke-linecap="round"/>'
         '<path d="M16 21.5l5-6.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="21.5" r="2.1" fill="#fff"/></svg>')
-NAV = [("/right-now", "Right now"), ("/guides/heat-pumps", "Heat pumps"), ("/guides/solar-panels", "Solar"), ("/guides/home-batteries", "Batteries"),
+NAV = [("/heat-pump-grant-checker", "Grant checker"), ("/right-now", "Right now"), ("/guides/heat-pumps", "Heat pumps"), ("/guides/solar-panels", "Solar"), ("/guides/home-batteries", "Batteries"),
        ("/heat-pump-grants-by-council", "Grants by council"), ("/landlords", "Landlords"), ("/about", "About")]
 
 
@@ -23,7 +23,7 @@ FOOTER = ('<footer><div class="wrap">'
           'Every figure is checked at its official source and dated. General information only, never advice on a particular home.</p></div>'
           '<div><h3>Guides</h3><ul><li><a href="/guides/heat-pumps">Heat pumps</a></li><li><a href="/guides/which-heat-pump">Which heat pump?</a></li><li><a href="/guides/solar-panels">Solar panels</a></li><li><a href="/guides/home-batteries">Home batteries</a></li>'
           '<li><a href="/guides/boiler-upgrade-scheme">The heat pump grant</a></li><li><a href="/guides/vat-on-solar-and-heat-pumps-2027">VAT to 31 March 2027</a></li><li><a href="/landlords">Landlords: EPC C by 2030</a></li><li><a href="/guides/home-energy-jargon">Jargon buster</a></li></ul></div>'
-          '<div><h3>Figures</h3><ul><li><a href="/right-now">Right now: deadlines and changes</a></li><li><a href="/heat-pump-grants-by-council">Heat pump grants by council</a></li>'
+          '<div><h3>Figures</h3><ul><li><a href="/right-now">Right now: deadlines and changes</a></li><li><a href="/heat-pump-grant-checker">Grant checker</a></li><li><a href="/heat-pump-grants-by-council">Heat pump grants by council</a></li>'
           '<li><a href="/boiler-upgrade-scheme-statistics">Grant figures, charted</a></li><li><a href="/guides/energy-price-cap-january-2027">January 2027 price cap</a></li><li><a href="/home-energy-events">Home energy events</a></li></ul></div>'
           '<div><h3>Wattwell</h3><ul><li><a href="/quotes">Get quotes</a></li><li><a href="/about">How we check, and how we\'re paid</a></li><li><a href="/for-installers">For installers</a></li>'
           '<li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li>rory@wattwell.co.uk</li></ul></div>'

@@ -260,3 +260,11 @@ ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .wh
 .rn{display:flex;flex-direction:column;gap:4px;background:var(--card);border-left:1px solid var(--line);padding:16px;color:inherit;text-decoration:none}
 .rn:hover{background:var(--wash)}.rn b.dl{margin:0;align-self:flex-start;font-size:1rem}.rn span{font-weight:700;line-height:1.3}.rn small{color:var(--ink-3)}
 /* live:end */
+
+/* gck:start */
+.gbars{list-style:none;padding:0;margin:14px 0 20px}.gbars li{display:grid;grid-template-columns:minmax(120px,14rem) 1fr 3rem;gap:12px;align-items:center;padding:5px 0;font-size:.95rem}.gbars i{display:block;height:12px;border-radius:2px;background:#F2A900;width:var(--w)}.gbars b{text-align:right;font-variant-numeric:tabular-nums}
+.gckw{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px;align-items:start;margin:10px 0 50px}.gck fieldset{border:0;padding:0;margin:0 0 26px}.gck legend,.gck .cl{font-weight:700;font-size:1.08rem;padding:0;margin-bottom:10px;display:block}.gck .cl span{font-weight:400;font-size:.95rem}
+.gck fieldset label{display:inline-block;margin:0 8px 8px 0;cursor:pointer}.gck input[type=radio]{position:absolute;opacity:0}.gck fieldset span{display:block;padding:11px 16px;border:1.5px solid #cfd5df;border-radius:6px;background:#fff}.gck input:checked+span{background:#13203A;border-color:#13203A;color:#fff}.gck input:focus-visible+span{outline:3px solid #F2A900;outline-offset:2px}
+.gck input[list]{font:inherit;padding:12px 14px;border:1.5px solid #cfd5df;border-radius:6px;width:100%;max-width:24rem}.gres{position:sticky;top:90px;border-top:4px solid #F2A900;background:#fff;border-radius:0 0 6px 6px;padding:22px 24px;box-shadow:0 1px 0 #cfd5df}.gckw .gres,.gckw .gres p{color:#13203A;opacity:1}.gres p{margin:0 0 10px}.gres .amt{font-size:2.5rem;font-weight:800;line-height:1.1;letter-spacing:-.02em}
+@media(max-width:800px){.gckw{grid-template-columns:minmax(0,1fr);gap:10px}.gres{position:static}.gbars li{grid-template-columns:8.5rem 1fr 2.6rem}}
+/* gck:end */
