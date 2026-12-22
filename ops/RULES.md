@@ -13,6 +13,7 @@ Every agent that changes this site follows these. They override any older instru
 7. Official data lives in data/official/: bus_councils.csv and bus_national.json. When DESNZ publishes the monthly Boiler Upgrade Scheme statistics (around the third Thursday) or Ofgem updates its monthly scheme page, update those files from the official tables and run tools/build_data.py then tools/theme.py. Never type a figure that isn't in the official file.
 8. Header and footer come from tools/theme.py. Don't edit them in page files; change theme.py.
 9. Events go into data/live.json only; build_live.py lists them on /home-energy-events (no page per event).
+10. REGIONS AND CHECKER (22 Dec 2026): /heat-pump-grant-checker and ten /heat-pump-grants-<region> pages are built by tools/build_regions.py on every deploy from data/official/bus_councils.csv. Updating that CSV updates them. When the £9,000 oil and LPG grant ends on 31 March 2027, the checker switches by itself; the text in build_regions.py and which_guides.py needs changing by hand.
 
 These apply to every agent working on Wattwell (https://www.wattwell.co.uk). Rory wrote or approved each one.
 
