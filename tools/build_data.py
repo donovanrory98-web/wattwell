@@ -119,7 +119,7 @@ def main():
     monthly = nat["monthly"]; rec = max(monthly, key=lambda m: m["applications"])
     m_abbr = lambda m: m["month"][:3] + " " + m["month"][-2:]
     ofgd = nat["ofgem"]; cost = nat["ashp_cost_by_quarter"][-1]
-    upd = f'Figures: DESNZ Boiler Upgrade Scheme statistics (October 2026 release) and Ofgem\'s monthly scheme update of {ofg["last_updated"]}. Checked {bus["checked"]}.'
+    upd = f'Figures: DESNZ Boiler Upgrade Scheme statistics ({bus["release"]} release) and Ofgem\'s monthly scheme update of {ofg["last_updated"]}. Checked {bus["checked"]}.'
 
     # ---- council table page
     trs = []
@@ -184,7 +184,7 @@ def main():
     off = nat["gas_grid_ashp"]["Off gas grid"]; on = nat["gas_grid_ashp"]["On gas grid"]
     spent = list(ofgd["spent_by_year"].items())
     quarters = nat["ashp_cost_by_quarter"]
-    st = nat["status_to_oct26"]
+    st = nat["status"]
     body = (f'<div class="wrap"><div class="ahead"><p class="crumb"><a href="/">Wattwell</a> / Grant figures</p>'
             f'<h1>Boiler Upgrade Scheme statistics</h1>'
             f'<p class="lede">The official figures for the heat pump grant in England and Wales, as charts: applications each month, what installs cost, which fuels heat pumps are replacing, and how much of this year\'s budget is left.</p>'
@@ -197,7 +197,7 @@ def main():
             '</div>'
             '<div class="art" style="grid-template-columns:minmax(0,1fr)"><div style="min-width:0;display:grid;gap:36px">'
             f'<figure class="chart"><figcaption>Grant applications each month, last two years</figcaption>{bars_svg([(m_abbr(m), m["applications"]) for m in last24], hi_label=m_abbr(rec))}'
-            f'<p class="src">Voucher applications received, all technologies (DESNZ table M1.1). Applications jumped from July 2026, when the £9,000 grant for homes on oil and LPG began. October 2026: {rec["applications"]:,}, against {monthly[-13]["applications"]:,} a year earlier.</p></figure>'
+            f'<p class="src">Voucher applications received, all technologies (DESNZ table M1.1). Applications jumped from July 2026, when the £9,000 grant for homes on oil and LPG began. {E(monthly[-1]["month"])}: {monthly[-1]["applications"]:,}, against {monthly[-13]["applications"]:,} a year earlier.</p></figure>'
             '<div class="two">'
             f'<figure class="chart"><figcaption>What an air source heat pump install cost, before the grant</figcaption>{hbars([(q["quarter"], q["median"]) for q in quarters[-8:]], fmt=lambda v: f"£{v:,}", hi=quarters[-1]["quarter"])}'
             f'<p class="src">Median cost of air-to-water heat pump installs paid through the scheme, by quarter (DESNZ table Q1.1A). In {E(cost["quarter"])}, half cost between £{cost["lower_quartile"]:,} and £{cost["upper_quartile"]:,}.</p></figure>'

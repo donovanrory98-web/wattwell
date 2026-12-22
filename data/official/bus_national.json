@@ -1,11 +1,13 @@
 {
  "sources": {
   "bus_stats": {
-   "name": "Boiler Upgrade Scheme statistics, October 2026 (DESNZ, Official Statistics)",
-   "url": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-october-2026",
-   "file": "https://assets.publishing.service.gov.uk/media/6b05a2c4f3003ae7fcc035e8/Boiler_Upgrade_Scheme_BUS_Statistics_October_2026.xlsx",
-   "period": "23 May 2022 to 31 October 2026 (council table to 30 September 2026)",
-   "checked": "17 December 2026"
+   "name": "Boiler Upgrade Scheme statistics, November 2026 (DESNZ, Official Statistics)",
+   "url": "https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026",
+   "file": "https://assets.publishing.service.gov.uk/media/6b2170eae5a4867a05ed26c6/Boiler_Upgrade_Scheme_BUS_Statistics_November_2026.xlsx",
+   "release": "November 2026",
+   "to": "the end of November 2026",
+   "period": "23 May 2022 to 30 November 2026 (council table to 30 September 2026)",
+   "checked": "22 December 2026"
   },
   "ofgem_update": {
    "name": "BUS monthly scheme update (Ofgem)",
@@ -58,34 +60,34 @@
    "2025/26": 232232500
   },
   "remaining_2026_27": 119889500,
-  "remaining_note": "Includes an additional \u00a3120 million made available on 5 November 2026. Ofgem says the remaining figure moves as vouchers expire or are returned."
+  "remaining_note": "Includes an additional £120 million made available on 5 November 2026. Ofgem says the remaining figure moves as vouchers expire or are returned."
  },
- "status_to_oct26": {
-  "voucher_applications": 175160,
-  "vouchers_issued": 139840,
-  "redemption_applications": 103335,
-  "redemptions_paid": 101742,
+ "status": {
+  "voucher_applications": 187655,
+  "vouchers_issued": 147647,
+  "redemption_applications": 108329,
+  "redemptions_paid": 106430,
   "by_tech_paid": {
-   "Air-to-water heat pumps": 99651,
-   "Ground source heat pumps": 1625,
+   "Air-to-water heat pumps": 104302,
+   "Ground source heat pumps": 1654,
    "Shared ground loop": 37,
-   "Biomass boilers": 429,
+   "Biomass boilers": 437,
    "Air-to-air heat pumps": 0
   }
  },
  "fuel_displaced_ashp": {
-  "Gas": 55586,
-  "Oil": 18033,
-  "None (new or no previous system)": 11556,
-  "Direct electric": 9613,
-  "LPG": 3144,
-  "Coal": 950,
-  "Other": 739,
+  "Gas": 57912,
+  "Oil": 19348,
+  "None (new or no previous system)": 11785,
+  "Direct electric": 10137,
+  "LPG": 3353,
+  "Coal": 983,
+  "Other": 754,
   "Unknown": 30
  },
  "gas_grid_ashp": {
-  "On gas grid": 61529,
-  "Off gas grid": 38122
+  "On gas grid": 64094,
+  "Off gas grid": 40208
  },
  "monthly": [
   {
@@ -357,6 +359,11 @@
    "month": "Oct 2026",
    "applications": 14286,
    "vouchers_issued": 8221
+  },
+  {
+   "month": "Nov 2026",
+   "applications": 12495,
+   "vouchers_issued": 7807
   }
  ],
  "ashp_cost_by_quarter": [
