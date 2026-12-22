@@ -21,7 +21,7 @@ def header(cur):
 FOOTER = ('<footer><div class="wrap">'
           f'<div><a class="brand" href="/">{LOGO}Wattwell</a><p style="margin-top:14px">An independent guide to heat pumps, solar panels and home batteries in the UK, and to the energy rules for landlords. '
           'Every figure is checked at its official source and dated. General information only, never advice on a particular home.</p></div>'
-          '<div><h3>Guides</h3><ul><li><a href="/guides/heat-pumps">Heat pumps</a></li><li><a href="/guides/solar-panels">Solar panels</a></li><li><a href="/guides/home-batteries">Home batteries</a></li>'
+          '<div><h3>Guides</h3><ul><li><a href="/guides/heat-pumps">Heat pumps</a></li><li><a href="/guides/which-heat-pump">Which heat pump?</a></li><li><a href="/guides/solar-panels">Solar panels</a></li><li><a href="/guides/home-batteries">Home batteries</a></li>'
           '<li><a href="/guides/boiler-upgrade-scheme">The heat pump grant</a></li><li><a href="/guides/vat-on-solar-and-heat-pumps-2027">VAT to 31 March 2027</a></li><li><a href="/landlords">Landlords: EPC C by 2030</a></li><li><a href="/guides/home-energy-jargon">Jargon buster</a></li></ul></div>'
           '<div><h3>Figures</h3><ul><li><a href="/right-now">Right now: deadlines and changes</a></li><li><a href="/heat-pump-grants-by-council">Heat pump grants by council</a></li>'
           '<li><a href="/boiler-upgrade-scheme-statistics">Grant figures, charted</a></li><li><a href="/guides/energy-price-cap-january-2027">January 2027 price cap</a></li><li><a href="/home-energy-events">Home energy events</a></li></ul></div>'
