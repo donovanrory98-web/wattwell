@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -448,6 +448,58 @@
    "text": "A free home energy advice stall run by Cambridge Retrofit Hub alongside the Cambridge Room Repair Cafe. Home energy advisors talk you through ways to make your home more comfortable, healthier and more energy efficient, from sealing draughts, understanding heating controls and avoiding mould to loft insulation, air source heat pumps or a full retrofit. Tenants and landlords are welcome as well as homeowners. No need to book. At The Cambridge Room, Unit 57, The Grafton Centre.",
    "url": "https://www.cambridgeretrofithub.org/training-and-events",
    "checked": "2026-12-21"
+  },
+  {
+   "id": "derby-energy-savers-week-2027-01-18",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "when": "Monday 18 January 2027, 10am to 2pm",
+   "title": "Energy Savers Week drop-in",
+   "organiser": "Derby City Council Home Energy Advice Service",
+   "town": "Derby",
+   "county": "Derbyshire",
+   "text": "Derby City Council's Home Energy Advice Service runs free Energy Savers Week drop-ins at the Council House. Speak to the team for free, impartial advice on cutting energy use, making your home more comfortable and finding further support, and pick up free energy-saving items.",
+   "url": "https://www.derby.gov.uk/environment-and-planning/climate-change/home-energy-advice",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "derby-energy-savers-week-2027-01-20",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "when": "Wednesday 20 January 2027, 10am to 2pm",
+   "title": "Energy Savers Week drop-in",
+   "organiser": "Derby City Council Home Energy Advice Service",
+   "town": "Derby",
+   "county": "Derbyshire",
+   "text": "Derby City Council's Home Energy Advice Service runs free Energy Savers Week drop-ins at the Council House. Speak to the team for free, impartial advice on cutting energy use, making your home more comfortable and finding further support, and pick up free energy-saving items.",
+   "url": "https://www.derby.gov.uk/environment-and-planning/climate-change/home-energy-advice",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "derby-energy-savers-week-2027-01-22",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "when": "Friday 22 January 2027, 10am to 2pm",
+   "title": "Energy Savers Week drop-in",
+   "organiser": "Derby City Council Home Energy Advice Service",
+   "town": "Derby",
+   "county": "Derbyshire",
+   "text": "Derby City Council's Home Energy Advice Service runs free Energy Savers Week drop-ins at the Council House. Speak to the team for free, impartial advice on cutting energy use, making your home more comfortable and finding further support, and pick up free energy-saving items.",
+   "url": "https://www.derby.gov.uk/environment-and-planning/climate-change/home-energy-advice",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "bwce-cosy-homes-clutton-2027-01-28",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thursday 28 January 2027, 7pm to 9pm",
+   "title": "Cosy Homes workshop (with foraging and fermenting)",
+   "organiser": "Bath & West Community Energy, with Ecowild CIC",
+   "town": "Clutton",
+   "county": "Somerset",
+   "text": "A free hands-on workshop at Clutton Village Hall on practical ways to make your home warmer and more energy efficient, from simple low and zero cost DIY measures to heat pumps and solar panels, and the financial support available. For homeowners, landlords and renters, including those on lower incomes. Funded by Retrofit West. The evening also includes foraging and fermenting activities. Booking via the organiser's page.",
+   "url": "https://www.bwce.coop/events-posts/cosy-homes-foraging-fermenting-workshop-clutton",
+   "checked": "2026-12-23"
   }
  ],
  "regulars": [
