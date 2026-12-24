@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -500,6 +500,45 @@
    "text": "A free hands-on workshop at Clutton Village Hall on practical ways to make your home warmer and more energy efficient, from simple low and zero cost DIY measures to heat pumps and solar panels, and the financial support available. For homeowners, landlords and renters, including those on lower incomes. Funded by Retrofit West. The evening also includes foraging and fermenting activities. Booking via the organiser's page.",
    "url": "https://www.bwce.coop/events-posts/cosy-homes-foraging-fermenting-workshop-clutton",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-clocktower-2027-01-09",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "when": "Saturday 9 January 2027, 10am to 2pm",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "Croydon",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at the Croydon Clocktower on Katharine Street, outside the entrance to the Central Library, on the second Saturday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-norbury-2027-01-12",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "when": "Tuesday 12 January 2027, 10am to 2pm",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "Norbury",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at Norbury Library on Beatrice Avenue on the second Tuesday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kingston-richmond-efficient-homes-show-2027-01-23",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "when": "Saturday 23 January 2027, 11:30am to 3pm",
+   "title": "Kingston & Richmond Efficient Homes Show",
+   "organiser": "Kingston Council",
+   "town": "Richmond upon Thames",
+   "county": "London",
+   "text": "The first Kingston & Richmond Efficient Homes Show, a free event at Grey Court School on how to make your home warmer, greener and cheaper to run. Two short talks: quick wins and easy home energy savings, from draught-proofing to smart thermostat habits; and heat pumps, solar panels and battery storage, including available government grants and questions to ask installers. Plus an exhibition of qualified suppliers of heat pumps, solar panels, insulation and more. For homeowners, renters and landlords. Book through the organiser's Eventbrite page.",
+   "url": "https://www.eventbrite.co.uk/e/kingston-richmond-efficient-homes-show-tickets-2002299935006",
+   "checked": "2026-12-24"
   }
  ],
  "regulars": [
