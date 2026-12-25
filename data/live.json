@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -79,6 +79,20 @@
    "src": [
     "GOV.UK",
     "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+   ]
+  },
+  {
+   "id": "hep-emails",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "kind": "date",
+   "title": "£100 Household Energy Payment: council emails from 4 January",
+   "body": "From 4 January 2027, councils in England will email a second letter, from the Prime Minister and the Chancellor, to eligible households they hold an email address for. Councils have been asked not to put a link for bank details in the email, so give your details only through your council’s own website. The payment shows on bank statements as ‘GOV ENERGY PAYMENT’.",
+   "who": "Council tax bands A to D, England",
+   "link": "/guides/household-energy-payment",
+   "src": [
+    "GOV.UK (MHCLG council tax information letter 11/2026)",
+    "https://www.gov.uk/government/publications/council-tax-information-letter-112026-household-energy-payment-2027/council-tax-information-letter-112026-household-energy-payment-2027"
    ]
   },
   {
@@ -539,6 +553,45 @@
    "text": "The first Kingston & Richmond Efficient Homes Show, a free event at Grey Court School on how to make your home warmer, greener and cheaper to run. Two short talks: quick wins and easy home energy savings, from draught-proofing to smart thermostat habits; and heat pumps, solar panels and battery storage, including available government grants and questions to ask installers. Plus an exhibition of qualified suppliers of heat pumps, solar panels, insulation and more. For homeowners, renters and landlords. Book through the organiser's Eventbrite page.",
    "url": "https://www.eventbrite.co.uk/e/kingston-richmond-efficient-homes-show-tickets-2002299935006",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "frome-healthy-homes-drop-in-pantry-2027-01-12",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "when": "Tuesday 12 January 2027, 2pm to 4:30pm",
+   "title": "Frome Healthy Homes energy advice drop-in",
+   "organiser": "Frome Town Council (Healthy Homes)",
+   "town": "Frome",
+   "county": "Somerset",
+   "text": "Frome Town Council’s Healthy Homes team holds regular energy advice drop-ins: stop by for a one-to-one chat with a trained energy adviser. This session is at The Pantry, Elliot Building, on the second Tuesday of every month. Volunteers can also arrange a home visit, and can refer you to the Centre for Sustainable Energy for grant-funded energy improvements where appropriate.",
+   "url": "https://www.frometowncouncil.gov.uk/our-community/our-sustainability-work/healthy-homes/energy-advice/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "frome-healthy-homes-drop-in-key-centre-2027-01-20",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "when": "Wednesday 20 January 2027, 9am to 11am",
+   "title": "Frome Healthy Homes energy advice drop-in",
+   "organiser": "Frome Town Council (Healthy Homes)",
+   "town": "Frome",
+   "county": "Somerset",
+   "text": "Frome Town Council’s Healthy Homes team holds regular energy advice drop-ins: stop by for a one-to-one chat with a trained energy adviser. This session is at The Key Centre, on the third Wednesday of every month. Volunteers can also arrange a home visit, and can refer you to the Centre for Sustainable Energy for grant-funded energy improvements where appropriate.",
+   "url": "https://www.frometowncouncil.gov.uk/our-community/our-sustainability-work/healthy-homes/energy-advice/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "frome-healthy-homes-drop-in-town-hall-2027-01-28",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thursday 28 January 2027, 10am to 2pm",
+   "title": "Frome Healthy Homes energy advice drop-in",
+   "organiser": "Frome Town Council (Healthy Homes)",
+   "town": "Frome",
+   "county": "Somerset",
+   "text": "Frome Town Council’s Healthy Homes team holds regular energy advice drop-ins: stop by for a one-to-one chat with a trained energy adviser. This session is at Frome Town Hall, on the fourth Thursday of every month. Volunteers can also arrange a home visit, and can refer you to the Centre for Sustainable Energy for grant-funded energy improvements where appropriate.",
+   "url": "https://www.frometowncouncil.gov.uk/our-community/our-sustainability-work/healthy-homes/energy-advice/",
+   "checked": "2026-12-25"
   }
  ],
  "regulars": [
