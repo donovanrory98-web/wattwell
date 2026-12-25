@@ -268,3 +268,31 @@ ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .wh
 .gck input[list]{font:inherit;padding:12px 14px;border:1.5px solid #cfd5df;border-radius:6px;width:100%;max-width:24rem}.gres{position:sticky;top:90px;border-top:4px solid #F2A900;background:#fff;border-radius:0 0 6px 6px;padding:22px 24px;box-shadow:0 1px 0 #cfd5df}.gckw .gres,.gckw .gres p{color:#13203A;opacity:1}.gres p{margin:0 0 10px}.gres .amt{font-size:2.5rem;font-weight:800;line-height:1.1;letter-spacing:-.02em}
 @media(max-width:800px){.gckw{grid-template-columns:minmax(0,1fr);gap:10px}.gres{position:static}.gbars li{grid-template-columns:8.5rem 1fr 2.6rem}}
 /* gck:end */
+/* map pictures */
+.tmap{margin:26px 0 34px;padding:0;max-width:none}
+.tmap-f{position:relative;border-radius:4px;overflow:hidden;border:1px solid #D9DFE7}
+.tmap-f picture,.tmap-f img{display:block;width:100%;height:auto;margin:0;border-radius:0}
+.tp{position:absolute;left:var(--x);top:var(--y);width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;z-index:1}
+.tp span{position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);background:#13203A;color:#fff;font:600 .84rem/1.25 Schibsted,system-ui,sans-serif;padding:6px 10px;border-radius:5px;white-space:nowrap;opacity:0;pointer-events:none}
+.tp:hover,.tp:focus-visible{outline:3px solid #13203A;outline-offset:-2px;background:rgba(255,255,255,.4);z-index:3}
+.tp:hover span,.tp:focus span{opacity:1}
+.tp-p{display:none}
+.tmap figcaption{margin:11px 0 0;font-size:.95rem;line-height:1.5;text-align:left;max-width:none}
+.tmap figcaption small{font-size:.8rem;opacity:.85}
+.tkey{margin:12px 0 0;font-size:.95rem}
+.tkey summary{cursor:pointer;font-weight:700;color:#13203A;padding:6px 0}
+.tkey ol{margin:6px 0 0;padding:0 0 0 1.9em;columns:3 230px;column-gap:28px}
+.tkey li{margin:0 0 7px;break-inside:avoid;padding-left:3px}
+.tkey li::marker{color:#13203A;font-weight:700}
+@media(max-width:640px){.tp{left:var(--p);top:var(--q)}.tp-d{display:none}.tp-p{display:block}.tkey ol{columns:2 140px;column-gap:18px}.tkey li a{display:inline-block;padding:3px 0}}
+.tmap figcaption a{text-decoration:underline}
+.ahead+.tmap{margin:28px 0 8px}
+.hero-grid{display:grid;gap:clamp(22px,4vw,52px);align-items:center}@media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)!important}}
+.hhouse{margin:0}.hhouse .tmap-f{border:0;border-radius:0}
+.hkey{list-style:none;counter-reset:k;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 18px;font-size:.92rem;line-height:1.35}
+.hkey li{counter-increment:k;position:relative;padding-left:30px}.hkey li:before{content:counter(k);position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#13203A;color:#fff;font-size:.78rem;font-weight:800;display:grid;place-items:center}
+.hkey a,.hkey b{font-weight:700;display:block}.hkey span{color:var(--ink-2)}
+.phonekey{display:none}@media(max-width:640px){.phonekey{display:block}}
+/* the hosting badge covers text on phones; our plan lets us hide it */
+#nl-badge-frame{display:none!important}
+/* map pictures end */
