@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-28",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -19,8 +19,8 @@
     "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027"
    ],
    [
-    "Ofgem: Energy price cap explained",
-    "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained"
+    "Ofgem: Energy price cap and standing charges explained",
+    "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained"
    ]
   ]
  },
@@ -592,6 +592,45 @@
    "text": "Frome Town Council’s Healthy Homes team holds regular energy advice drop-ins: stop by for a one-to-one chat with a trained energy adviser. This session is at Frome Town Hall, on the fourth Thursday of every month. Volunteers can also arrange a home visit, and can refer you to the Centre for Sustainable Energy for grant-funded energy improvements where appropriate.",
    "url": "https://www.frometowncouncil.gov.uk/our-community/our-sustainability-work/healthy-homes/energy-advice/",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "purley-citizens-advice-energy-workshop-2027-01-07",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "when": "Thursday 7 January 2027, 10am to 12pm",
+   "title": "Energy advice workshop with Citizens Advice Croydon",
+   "organiser": "MS Society Croydon Group, with Citizens Advice Croydon (Energise Croydon)",
+   "town": "Purley",
+   "county": "London",
+   "text": "A free energy advice workshop at Christ Church, Purley, run by Citizens Advice Croydon as part of its Energise Croydon project. It covers energy saving tips, switching supplier or tariff, meter readings and smart meters, help if you are struggling to pay, the Warm Home Discount, the Winter Fuel Payment, the Priority Services Register and energy efficiency home improvements. Bring your energy questions. Book a place on the organiser's Eventbrite page; there is ramp access and limited free parking.",
+   "url": "https://www.eventbrite.co.uk/e/energy-advice-workshop-citizens-advice-croydon-tickets-2005950098744",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hackney-energy-advice-hillman-street-2027-01-04",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "when": "Monday 4 January 2027, 9:30am to 1pm",
+   "title": "Hackney energy saving advice session",
+   "organiser": "Hackney Council, with East End Citizens Advice",
+   "town": "Hackney",
+   "county": "London",
+   "text": "A free drop-in energy advice session with East End Citizens Advice at the Hackney Service Centre, 1 Hillman Street, held on Mondays (not bank holidays). No need to book. Get help switching supplier, agreeing repayment plans with energy and water companies, applying for energy grants, discounts and vouchers, and lowering your energy use; you may also be able to pick up free energy-saving items. If you need more support, ask the adviser for a phone call or home visit.",
+   "url": "https://www.hackney.gov.uk/community-safety-and-environment/energy/energy-saving-advice-sessions",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hackney-energy-advice-poole-road-2027-01-06",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "when": "Wednesday 6 January 2027, 10am to midday",
+   "title": "Hackney energy saving advice session",
+   "organiser": "Hackney Council, with Hackney Quest",
+   "town": "Hackney",
+   "county": "London",
+   "text": "A free drop-in energy advice session with Hackney Quest at 1 Poole Road, held on Wednesdays. No need to book. Get help switching supplier, agreeing repayment plans with energy and water companies, applying for energy grants, discounts and vouchers, and lowering your energy use; you may also be able to pick up free energy-saving items. If you need more support, ask the adviser for a phone call or home visit.",
+   "url": "https://www.hackney.gov.uk/community-safety-and-environment/energy/energy-saving-advice-sessions",
+   "checked": "2026-12-28"
   }
  ],
  "regulars": [
