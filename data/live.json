@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-30",
  "price_cap": {
   "period": "1 January to 31 March 2027",
   "typical_dd": 2166,
@@ -631,6 +631,84 @@
    "text": "A free drop-in energy advice session with Hackney Quest at 1 Poole Road, held on Wednesdays. No need to book. Get help switching supplier, agreeing repayment plans with energy and water companies, applying for energy grants, discounts and vouchers, and lowering your energy use; you may also be able to pick up free energy-saving items. If you need more support, ask the adviser for a phone call or home visit.",
    "url": "https://www.hackney.gov.uk/community-safety-and-environment/energy/energy-saving-advice-sessions",
    "checked": "2026-12-28"
+  },
+  {
+   "id": "clackmannanshire-home-energy-drop-in-2027-01-05",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "when": "Tuesday 5 January 2027, 9am to 5pm",
+   "title": "Home energy advice drop-in",
+   "organiser": "Clackmannanshire Council Energy Advice team",
+   "town": "Alloa",
+   "county": "Clackmannanshire",
+   "text": "The council's Energy Advice team holds weekly drop-in sessions at Kilncraigs in Alloa every Tuesday and Thursday through 2027. Pop in for help understanding your fuel bills, ideas for saving energy in your home, and to find out whether you qualify for the Warm Home Discount. You can also make an appointment instead.",
+   "url": "https://www.clacks.gov.uk/community/events/?event=3366",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "clackmannanshire-home-energy-drop-in-2027-01-07",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "when": "Thursday 7 January 2027, 9am to 5pm",
+   "title": "Home energy advice drop-in",
+   "organiser": "Clackmannanshire Council Energy Advice team",
+   "town": "Alloa",
+   "county": "Clackmannanshire",
+   "text": "The council's Energy Advice team holds weekly drop-in sessions at Kilncraigs in Alloa every Tuesday and Thursday through 2027. Pop in for help understanding your fuel bills, ideas for saving energy in your home, and to find out whether you qualify for the Warm Home Discount. You can also make an appointment instead.",
+   "url": "https://www.clacks.gov.uk/community/events/?event=3366",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-selsdon-2027-01-11",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "when": "Monday 11 January 2027, 1:30pm to 3:30pm",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "Selsdon",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at Selsdon Library on Addington Road on the second Monday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-purley-library-2027-01-12",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "when": "Tuesday 12 January 2027, 1:30pm to 3:30pm",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "Purley",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at Purley Library on Banstead Road on the second Tuesday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-new-addington-2027-01-19",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "when": "Tuesday 19 January 2027, 9:30am to 11:30am",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "New Addington",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at the Family Centre on Fieldway on the third Tuesday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "croydon-healthy-homes-drop-in-ashburton-2027-01-26",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "when": "Tuesday 26 January 2027, 1pm to 3pm",
+   "title": "Croydon Healthy Homes energy advice drop-in",
+   "organiser": "Croydon Council (Croydon Healthy Homes)",
+   "town": "Croydon (Addiscombe)",
+   "county": "London",
+   "text": "Croydon Healthy Homes, the council's energy advice service, holds a drop-in at Ashburton Hall Cafe (Tollgate Room) in Ashburton Park on the last Tuesday of each month. No need to book. Get advice on schemes to help reduce your fuel bills and make your home more energy efficient; if you want advice about high energy costs, bring your latest energy bill or statement.",
+   "url": "https://www.croydon.gov.uk/environment/sustainable-development/energy/energy-advice-events",
+   "checked": "2026-12-30"
   }
  ],
  "regulars": [
