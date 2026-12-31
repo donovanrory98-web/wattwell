@@ -22,7 +22,8 @@ def page(u, t):
             t = t.replace("<!--pic:slot-->", "<!--pic:slot-->" + f, 1)
         elif at:
             f = S.figure(u, m, alt, m["cap"], at == "top", links=False, credit="", extra=(f'<div class="phonekey">{keylist(m)}</div>' if m.get("key") else "")).replace(" <small></small>", "")
-            if at == "epc":
+            if "<!--pic:here-->" in t: i = t.index("<!--pic:here-->") + 15
+            elif at == "epc":
                 x = re.search(r"<h2[^>]*>EPC C for every tenancy", t); i = x.start() if x else end_tag(t, t.find('<div class="ahead"'))
             else: i = end_tag(t, t.find('<div class="ahead"'))
             t = t[:i] + f + t[i:]

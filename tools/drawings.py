@@ -370,6 +370,33 @@ def deadline(phone=False):
     return a
 
 
+def oilprice(phone=False):
+    """The official heating oil price each month, against the prices at which a heat pump costs the same to run."""
+    import running_costs as R
+    K = [k for k in sorted(R.OIL) if not phone or k >= "2024"]; V = [R.OIL[k] for k in K]
+    a = Art(1600, 660) if not phone else Art(900, 800); x0, x1, y0, y1 = (92, 1176, 570, 74) if not phone else (74, 872, 706, 96); f = 1 if not phone else 1.3
+    X_ = lambda i: x0 + (x1 - x0) * (i + .5) / len(K); Y = lambda p: y0 - (y0 - y1) * p / 120
+    a.text(x0 - 68 if not phone else 10, 36 if not phone else 40, "Heating oil, pence a litre", 28 * f, B, INK)
+    for g in (0, 40, 80, 120): a.line([(x0, Y(g)), (x1, Y(g))], L2, 2); a.text(x0 - 14, Y(g) + 9, str(g), 25 * f, M, INK3, "end")
+    for y in sorted({k[:4] for k in K}):
+        i = K.index(y + "-01"); xa = x0 + (x1 - x0) * i / len(K); xb = x0 + (x1 - x0) * (i + 12) / len(K); a.line([(xa, y0), (xa, y0 + 12)], L1, 2); a.text((xa + xb) / 2, y0 + 42 * (1 if not phone else 1.2), y, 26 * f, M, INK2, "middle")
+    for e in R.EFF:                                             # the level prices: an amber line each, named at the end
+        p = R.level(e); a.line([(x0, Y(p)), (x1, Y(p))], AMB, 5)
+        if not phone: a.text(x1 + 18, Y(p) + 9, f"{p:.0f}p", 27, X, INK); a.text(x1 + 18 + width(f"{p:.0f}p", 27, X) + 12, Y(p) + 9, f"if it makes {e:g}" + (" units of heat" if e == 4 else ""), 25, M, INK2)
+        else: a.text(x0 + 8, Y(p) - 11, f"{p:.0f}p", 34, X, INK, halo="#fff", hw=6); a.text(x0 + 8 + width(f"{p:.0f}p", 34, X) + 12, Y(p) - 11, f"if it makes {e:g}" + (" units of heat" if e == 4 else ""), 31, M, INK2, halo="#fff", hw=6)
+    if not phone:
+        for i, t in enumerate(("A heat pump and a", "modern oil boiler", "cost the same at")): a.text(x1 + 18, 34 + i * 30, t, 25, B if i < 3 else M, INK)
+    pts = [(X_(i), Y(v)) for i, v in enumerate(V)]; a.line(pts, "#fff", 11); a.line(pts, INK, 5.5 if not phone else 7)
+    hi, lo = max(range(len(V)), key=V.__getitem__), K.index("2026-02")
+    for i, t, dy, an in ((hi, "October", -20, "end"), (lo, "February", 44 * f, "middle"), (len(V) - 1, "December", 74 * f, "end")):
+        cx, cy = pts[i]; v = f"{V[i]:.0f}p"
+        if i == len(V) - 1: a.line([(cx, cy), (cx, cy + dy - 26 * f)], INK3, 2)
+        a.circle(cx, cy, 9 * f, INK, "#fff", 3)
+        if i == hi: a.text(cx + 8, cy + dy, f"{v}, {t}", 26 * f, B, INK, an, halo="#fff", hw=7)
+        else: a.text(cx + (4 if an == "end" else 0), cy + dy, v, 26 * f, B, INK, an, halo="#fff", hw=7); a.text(cx + (4 if an == "end" else 0), cy + dy + 28 * f, t, 24 * f, M, INK2, an, halo="#fff", hw=7)
+    return a
+
+
 def card(title, sub, crop, src=None):
     """A share picture: a few words beside a close-up of one of the drawings. crop is the x, y and width of the part to show."""
     a = Art(1200, 675); b = src() if src else house("bare")[0]; x, y, w = crop
@@ -393,6 +420,7 @@ PAGES = {   # page: (file name, drawing, share words, share close-up, descriptio
     "/guides/boiler-upgrade-scheme": ("boiler-upgrade-scheme-grant-amounts", grants, ("The Boiler|Upgrade|Scheme", "Which grant can|you get?", (30, 24, 560), grants), "Chart of Boiler Upgrade Scheme grants: £9,000 replacing oil or LPG until 31 March 2027, £7,500 for air or ground source, £5,000 for biomass, £2,500 for air-to-air", "The four grants in England and Wales. Each home can have one.", "top"),
     "/guides/plug-in-solar": ("plug-in-solar-panels", plugin, ("Plug-in solar:|the rules and|the cost", "From about £450.|No installer needed", (120, 170, 560), plugin), "Drawing of a plug-in solar kit: two panels on a frame in the garden, a cable to an outdoor socket, and a house running its fridge, TV and lights", "How a plug-in kit works. Amber is the power on its way in.", "top"),
     "/guides/9000-heat-pump-grant-oil-lpg": ("9000-heat-pump-grant-deadline", deadline, ("£9,000 off a|heat pump for|oil homes", "Apply by|31 March 2027", (120, 740, 460), None), "Timeline for the £9,000 heat pump grant: quotes in January, application in the first week of March, reply to Ofgem within 14 days, last day 31 March 2027, then three or six months to fit it", "The deadline is for the application. The work can follow.", "top"),
+    "/guides/heat-pump-vs-oil-boiler-running-costs": ("heating-oil-price-2021-to-2026", oilprice, ("Heat pump|or oil|boiler?", "Which costs less to run|at January 2027 prices", (-14, -76, 928), lambda: oilprice(True)), "Chart of the UK heating oil price each month from 2021 to 2026, from 35p a litre in January 2021 to 111p in October 2026 and 79p in December, with lines at 76p, 87p and 108p where a heat pump costs the same to run", "Above an amber line, that heat pump costs less to run than a modern oil boiler at January 2027's electricity price. Oil prices from GOV.UK.", "top"),
     "/guides/": ("home-energy-guides", None, ("Home energy|guides", "Grants, heat pumps, solar,|batteries and bills", FULL, None)),
     "/landlords": ("epc-c-rental-homes-2030", epc, ("Getting a|rental ready|for 2030", "EPC C for every tenancy|by 1 October 2030", (20, 10, 640), epc), "The seven EPC bands from A to G, with C marked as the lowest a rental home can have from 1 October 2030", "", "epc"),
     "/quotes": ("installer-quotes", None, ("Quotes from|installers|we've checked", "Heat pumps, solar|and home batteries", (900, 440, 400), None)), "/about": ("about-wattwell", None, ("An honest|guide to|home energy", "How we check what|we tell you", FULL, None)),

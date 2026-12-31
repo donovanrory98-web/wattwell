@@ -304,3 +304,6 @@ ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .wh
 /* the list on /guides */
 .prose .glist,.glist{list-style:none;padding:0;margin:0 0 28px;border-top:1px solid var(--line)}.prose .glist li,.glist li{margin:0;padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}.glist li::before{content:none}.glist a{font-weight:700}.glist span{color:var(--ink-2)}
 .tbl.stack thead th{white-space:normal}.tbl+p,.faq+p{margin-top:16px}
+/* the calculator on heat-pump-vs-oil-boiler-running-costs */
+.rcalc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;padding:20px;margin:0 0 16px;border:1px solid var(--line);border-top:4px solid var(--amber);background:var(--wash)}.rcalc label{display:grid;gap:6px;align-content:end;font-weight:700}.rcalc input,.rcalc select{font:inherit;font-weight:400;width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line-2);border-radius:6px;background:#fff;color:var(--ink)}.prose .rcalc .rout,.rcalc .rout{grid-column:1/-1;margin:0;padding-top:16px;border-top:1px solid var(--line-2);font-size:1.12rem}
+@media(max-width:640px){.rcalc{grid-template-columns:minmax(0,1fr);padding:16px}}
