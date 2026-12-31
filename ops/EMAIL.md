@@ -1,18 +1,9 @@
 ## Email account
 
-LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
+SENDING (Rory, 31 Dec 2026): nothing new goes out until Monday 4 January 2027. Until then, answer people who write to us and gather leads (ops/LEADS.md). From then on follow ops/SEND.md. It wins over every email template, number, reminder rule and order of work below.
 All Wattwell mail goes through the Composio Gmail account "portfolio" (id gmail_tret-talbot), sending as rory@wattwell.co.uk. COMPOSIO_SEARCH_TOOLS (session generate_id true) once, then COMPOSIO_MULTI_EXECUTE_TOOL with account "gmail_tret-talbot": GMAIL_FETCH_EMAILS, GMAIL_SEND_EMAIL (from_email "rory@wattwell.co.uk", include_signature false, plain text, bcc ["wattwellguide@gmail.com"]), GMAIL_SEND_EMAIL with subject "Re: <thread subject>" (never GMAIL_REPLY_TO_THREAD: it shows Rory's surname; see ops/WEB.md), GMAIL_CREATE_EMAIL_DRAFT (first line "[NEEDS RORY: reason]"). The sender name shows as "Rory".
 That inbox also holds the other sites' mail. Only touch mail sent to or from rory@wattwell.co.uk: queries like "to:rory@wattwell.co.uk newer_than:3d" and "from:rory@wattwell.co.uk". Never use the built-in Gmail tools.
 Old threads that started from wattwellguide@gmail.com stay there: reply and chase in that thread from that account (Composio account id gmail_strany-bena). Check both inboxes every run.
 
-## Daily sending ramp (first emails plus chases, for this desk; replies to people who wrote to us don't count)
-Rory, 13 Dec 2026: "go for a little bit more than 12 a day ... because you're national, I don't want to see low numbers ... we should easily be able to find lots of new places."
-- Mon 14 to Sun 20 Dec 2026: 20 a day.
-- Mon 21 Dec 2026 to Sun 3 Jan 2027: send nothing new (inbox and replies only).
-- 4 to 10 Jan 2027: 30 a day. 11 to 17 Jan: 45 a day. 18 to 24 Jan: 60 a day. From 25 Jan: 75 a day, and never more until Rory says so.
-- RAMP GATE (16 Dec 2026, deliverability): new domains with low replies land in spam when volume rises. Only move up a step if the last 7 days' first emails got real replies from at least 8% of businesses AND the domain has SPF and DMARC records (check with leadcheck or dig). Otherwise stay at 20 a day and say so first in the report.
-- FLOOR (Rory, 14 Dec 2026: "no low sending out of emails, I want 20"): send the FULL day's number every run (20 a day this week). Anything under the full number is a failure to explain first in the report. The whole UK is in scope, so running short means widening the search (next county, next register, next lead source in ops/DESK.md), not stopping. If you still end below 80%, say exactly why first in the report.
-- Work fast: find leads in batches (a whole county or register page at a time), check Ltd status for the batch, then write and send. Don't spend the page budget on one business.
-- IF A SOURCE CAN'T BE READ (a register or directory page that is script-driven, blocked or empty), don't stop: switch straight to web search for businesses of that type, town by town, and qualify each one on its OWN website (email printed there, limited company shown there or found on Companies House). Never let one unreadable source cause a shortfall.
-- Budget for volume: read as many pages as hitting the daily number takes, with WebSearch, Companies House and leadcheck (rule 12, ops/WEB.md). A paused or empty Composio wallet is never a reason to send fewer: it doesn't affect WebSearch or WebFetch.
-- Hold at the current step (don't move up) if bounces over the last 7 days are above 2% or any spam or limit warning appeared. Send one at a time, never more than 10 in a burst.
+## How many a day
+ops/SEND.md says how many, in what order and when they go up. The older numbers and the rule about always hitting a daily target are gone (31 Dec 2026). A good email matters more than another email.

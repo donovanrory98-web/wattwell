@@ -1,10 +1,10 @@
-# LEAD SPRINT: sending paused, gather leads (from Thu 17 Dec 2026 until Rory says "resume sending")
+# Gathering leads (and when sending starts again)
 
 Rory, 17 Dec 2026: "Temporary increase the leads the agents gather to a much larger number please, email send out can halt for a bit unless it is responding to an email, I want a huge list pls in the excel file to be gathered every day for each domain and start with the others that have yet to come online".
 
-## 1. Sending is paused
-- Send NO first emails, chases, badge notes, link requests, council asks, update rounds or call-outs, on any site, until Rory says "resume sending" (Claude will update this file).
-- Still answer anyone who writes to us, the same day, exactly as before: thank-yous, answers, send-backs to someone who just replied, opt-outs, link thank-yous, "no cost" answers, and drafts for Rory. Replies are the only email that goes out.
+## 1. When sending starts again
+- Up to and including Sunday 3 January 2027 nothing new goes out: no first emails, reminders, badge notes, link requests or council asks, on any site. Replies are the only email that goes out: answer anyone who writes to us, the same day.
+- From Monday 4 January 2027 follow ops/SEND.md. Sending comes first. Gather only when it says to.
 
 ## 2. Where leads go: the Outreach tracker Sheet (private), not the repos
 - Sheet: https://claude.ai/artifact/KbVvdahXXRhYN7Bar5v5yw . Claude Docs connector: container {"kind":"project","id":"96959c09-76d9-46f9-9c1b-8b5d8a1f3ede"}, node {"object":"node","id":"efb3496b-b3ce"}, engine "workbook". Call the Claude Docs guide with items ["topic.sheets"] before your first Sheet call, then readSheets for the revision.
@@ -13,9 +13,9 @@ Rory, 17 Dec 2026: "Temporary increase the leads the agents gather to a much lar
   - Type: "business" (a possible listing) or "link: council" / "link: tourism" / "link: rail" / "link: charity" / "link: club" / "link: other" (a possible link).
   - Company no.: for businesses, the ACTIVE Ltd or LLP number from Companies House (leadcheck `ch`/`co`). No number means no first email later (PECR), so still add it but write "sole trader" or "partnership" here and Status "no email: not Ltd".
   - Status: "ready" for every good row. Added by: your name. Added: today's date (YYYY-MM-DD).
-- APPEND ONLY: read the tab's filledRange, write your rows below the last filled row in ONE update (split into several updates if over about 300 rows). Never edit, sort or delete rows anyone else wrote, never touch any other tab.
+- APPEND ONLY: read the tab's filledRange, write your rows below the last filled row in ONE update (split into several updates if over about 300 rows). Never edit, sort or delete rows anyone else wrote (the one exception is a row's Status after you've sent it: ops/SEND.md), never touch any other tab except "Answers".
 - Before adding a row, check it isn't already in that tab (search the Organisation and Website columns you read) and hasn't already been emailed (search that site's inbox for the domain).
-- Never write to the repos' ops/*.jsonl files again during the sprint (the repos are public). The Sheet is private.
+- Never write to the repos' ops/*.jsonl files again (the repos may be public). The Sheet is private.
 
 ## 3. Quality rules for every row
 - Read sites only with ops/leadcheck.py in the Composio sandbox (ops/WEB.md). Never WebFetch any site except our own.
@@ -24,7 +24,7 @@ Rory, 17 Dec 2026: "Temporary increase the leads the agents gather to a much lar
 - Page to offer: for link rows, the page on our site that suits them best (see ops/COUNCILS.md). For business rows, their page on our site if one exists, else "".
 - Never invent a fact, an address or a number. Quality first, but say plainly in your report if you fall short of your target and why.
 
-## 4. Who gathers what (targets per run)
+## 4. Who gathers what, up to Sunday 3 January (after that, ops/SEND.md says when)
 - Magpie 🐦‍⬛ (twice a day): the four sites not yet online FIRST, 30 rows each per run (120): businesses and link targets.
   - Cast & Creel (fishing lakes): day-ticket fisheries, commercial carp and trout lakes, fly-fishing waters (Ltd); links: angling clubs, tackle shops' "where to fish" pages, Angling Trust regions, council country parks, canal and river trust pages.
   - Lead & Lane (dog days out): dog-friendly attractions, gardens, farm parks, beaches with cafés, dog-friendly holiday parks and pubs (Ltd); links: rescues, dog walking groups, council dog walking and beach-access pages, National Trust and National Landscape walks pages.

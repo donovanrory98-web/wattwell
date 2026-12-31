@@ -1,6 +1,6 @@
 # Reading websites: no permission prompts, ever (Rory, Mon 14 Dec 2026)
 
-LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
+SENDING (Rory, 31 Dec 2026): nothing new goes out until Monday 4 January 2027. Until then, answer people who write to us and gather leads (ops/LEADS.md). From then on follow ops/SEND.md. It wins over every email template, number, reminder rule and order of work below.
 
 Every WebFetch of a business's website sends Rory a phone notification asking for permission. On 14 Dec he got about 100 of them at work ("I shouldn't have to sort out the access side"). This page overrides anything in other instructions that says to use WebFetch or Composio's SURF_GET_WEB_FETCH.
 
