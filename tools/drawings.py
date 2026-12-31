@@ -320,6 +320,56 @@ def epc(phone=False):
     return a
 
 
+PLUG = [("800W at most", "Only one kit for each home."), ("Straight into a socket", "No extension lead, no adaptor."), ("Your home uses it first", "The grid makes up any difference."), ("Spare goes to the grid", "You're not normally paid for it.")]
+
+
+def plugin(phone=False):
+    """A plug-in solar kit in the garden, the socket it goes into and what it runs."""
+    W, H = (1600, 600) if not phone else (900, 1010); a = Art(W, H); k = 1 if not phone else 900 / 1080; g = 500
+    a.open(transform=f"scale({k:.4f})"); a.clip("pl", "M0 0H1080V600H0Z"); a.open(clip_path="url(#pl)"); a.rect(0, 0, 1080, 600, W1); a.rect(0, g, 1080, 100, "#DDE3EC"); a.rect(0, g, 1080, 5, INK)
+    a.circle(92, 96, 44, AMB); [a.line([(92 + 60 * math.cos(math.radians(q)), 96 + 60 * math.sin(math.radians(q))), (92 + 76 * math.cos(math.radians(q)), 96 + 76 * math.sin(math.radians(q)))], AMB, 6) for q in range(0, 360, 30)]
+    for i in range(2):                                      # two panels leaning back on a frame
+        x, y0, y1, d = 168 + i * 150, g - 22, g - 262, 34; a.line([(x + 118, y1 + 30), (x + 176, g)], INK3, 7); a.line([(x + 8, y0), (x + 8, g)], INK, 8); a.line([(x + 128, y0), (x + 128, g)], INK, 8)
+        q = lambda u, v: (x + 136 * u + d * v, y0 + (y1 - y0) * v)
+        a.poly([q(0, 0), q(1, 0), q(1, 1), q(0, 1)], "#1B2C50"); [a.line([q(u / 3, 0), q(u / 3, 1)], "#6F86B4", 1.8) for u in (1, 2)]; [a.line([q(0, v / 6), q(1, v / 6)], "#6F86B4", 1.8) for v in range(1, 6)]; a.line([q(0, 0), q(1, 0), q(1, 1), q(0, 1)], AMB, 5, close=True)
+    a.rect(160, g - 8, 330, 10, INK, r=3); a.rect(196, g - 24, 54, 18, INK2, r=4); a.rect(388, g - 24, 54, 18, INK2, r=4)
+    a.path(f"M470 {g - 30}C520 {g - 30} 520 {g + 34} 566 {g + 34}H610Q640 {g + 34} 640 {g + 4}V{g - 66}", None, AMB, 9)
+    a.line([(1026, g), (1026, 176)], INK2, 11); a.line([(990, 200), (1062, 200)], INK2, 9); a.path("M930 176Q970 214 996 200", None, INK2, 4); a.path("M1056 200Q1080 212 1100 196", None, INK2, 4)
+    a.poly([(650, 236), (716, 118), (900, 118), (966, 236)], INK2); a.rect(842, 74, 34, 60, INK2); a.rect(836, 66, 46, 11, INK); a.rect(674, 236, 268, g - 236, "#fff", INK, 5)
+    a.rect(622, g - 108, 40, 44, "#fff", INK, 4, r=6); a.rect(638, g - 96, 8, 12, INK); a.rect(631, g - 80, 7, 8, INK); a.rect(646, g - 80, 7, 8, INK)
+    a.rect(698, g - 144, 66, 144, W2, INK, 4, r=4); a.line([(698, g - 92), (764, g - 92)], INK, 3.4); a.line([(752, g - 130), (752, g - 106)], INK, 5); a.line([(752, g - 80), (752, g - 48)], INK, 5)
+    a.rect(794, g - 150, 124, 74, INK, r=5); a.rect(801, g - 143, 110, 60, WARM); a.line([(856, g - 76), (856, g - 52)], INK, 7); a.rect(786, g - 52, 140, 52, W2, INK, 4); a.line([(856, g - 52), (856, g)], INK, 3)
+    a.line([(806, 238), (806, 262)], INK, 4); a.poly([(780, 288), (832, 288), (818, 262), (794, 262)], AMB); a.rect(872, g - 74, 40, 22, INK, r=3); a.line([(880, g - 74), (874, g - 60)], INK, 1)
+    for (bx, by), t in zip(((196, g - 292), (640, g - 142), (882, 312), (984, 150)), "1234"): badge(a, bx, by, t, 26)
+    a.close(); a.close()
+    for i, (t, l) in enumerate(PLUG):
+        if not phone: y = 92 + i * 134; badge(a, 1146, y + 6, i + 1, 24); a.text(1192, y, t, 33, B, INK); a.text(1192, y + 36, l, 21.5, M, INK2)
+        else: y = 580 + i * 112; badge(a, 58, y + 6, i + 1, 30); a.text(112, y, t, 42, B, INK); a.text(112, y + 44, l, 32, M, INK2)
+    return a
+
+
+def deadline(phone=False):
+    """What has to be done by 31 March 2027 for the £9,000 grant, and what can come later."""
+    if phone:
+        a = Art(900, 1120); S5 = [("January", "Surveys and three quotes", "Installers certified by MCS", 0), ("Mid February", "Choose one", "The grant is already off the price", 0), ("First week of March", "The application goes in", "Reply to Ofgem within 14 days", 1), ("31 March", "Last day for the £9,000", "And for fitting it free of VAT", 2), ("Then", "The work, if it isn't done", "3 months for air source, 6 for ground", 0)]
+        a.line([(74, 70), (74, 1010)], L1, 8)
+        for i, (d, t, l, c) in enumerate(S5):
+            y = 70 + i * 218; a.circle(74, y, 32 if c else 24, AMB if c else INK, "#fff", 6); a.text(140, y - 8, d, 32, M, INK2); a.text(140, y + 42, t, 44, B, INK); a.text(140, y + 88, l, 33, M, INK2)
+        return a
+    a = Art(1600, 600); X0, DW = 50, 1500 / 273; at = lambda m, d: X0 + DW * ((0, 31, 59, 90, 120, 151, 181, 212, 243)[m - 1] + d - 1)
+    for i, m in enumerate(("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep")):
+        x = at(i + 1, 1); w = (at(i + 2, 1) if i < 8 else 1550) - x; a.rect(x, 132, w, 418, W1 if i % 2 == 0 else "#fff"); a.text(x + 10, 120, m, 27, B, INK if i < 3 else INK2)
+    x = at(3, 31) + DW
+    def bar(x0, x1, y, t, tx=None): a.rect(x0, y, x1 - x0, 58, INK, r=4); a.text(tx or x0 + 16, y + 38, t, 25, B, "#fff")
+    bar(at(1, 4), at(2, 15), 156, "Surveys, quotes"); a.rect(at(3, 1), 156, at(3, 8) - at(3, 1), 58, AMB, r=4); a.text(at(3, 8) + 12, 194, "Apply", 26, B, INK)
+    a.rect(at(3, 8), 236, at(3, 22) - at(3, 8), 58, "#FFD873", r=4); a.text(at(3, 8) - 14, 274, "Reply to Ofgem in 14 days", 26, B, INK, "end")
+    bar(at(3, 24), at(6, 24), 340, "Air source: 3 months to fit it", x + 20); bar(at(3, 24), at(9, 24), 426, "Ground source: 6 months to fit it", x + 20)
+    a.line([(x, 30), (x, 550)], AMB2, 6); a.text(x + 20, 58, "31 March: last day to apply for the £9,000", 34, X, INK)
+    a.text(x + 20, 194, "Fit it by 31 March as well and there's no VAT.", 26, B, INK); a.text(x + 20, 232, "From April it's 5%.", 25, M, INK2)
+    a.text(X0, 586, "The months run from the day the voucher is issued. This example has it issued on 24 March.", 23, M, INK2)
+    return a
+
+
 def card(title, sub, crop, src=None):
     """A share picture: a few words beside a close-up of one of the drawings. crop is the x, y and width of the part to show."""
     a = Art(1200, 675); b = src() if src else house("bare")[0]; x, y, w = crop
@@ -341,6 +391,9 @@ PAGES = {   # page: (file name, drawing, share words, share close-up, descriptio
     "/guides/solar-panels": ("best-roof-direction-for-solar-panels", solar, ("Are solar panels|worth it for|your home?", "What they cost, save|and need from a roof", (160, 20, 680), solar), "Compass showing which way a roof should face for solar panels: south is ideal, east or west gives about 15 to 20% less, north is not recommended", "Which way your roof faces matters most. Figures from the Energy Saving Trust.", "top"),
     "/guides/home-batteries": ("how-a-home-battery-works", battery, ("Is a home|battery|worth it?", "What it does, and when|it pays for itself", (640, 20, 408), battery), "Three drawings of a house over a day: at midday solar panels fill the battery, in the evening the battery runs the house, at night it refills at a cheap rate", "What a battery does over a day. It only pays if it has cheap power to fill up with.", "top"),
     "/guides/boiler-upgrade-scheme": ("boiler-upgrade-scheme-grant-amounts", grants, ("The Boiler|Upgrade|Scheme", "Which grant can|you get?", (30, 24, 560), grants), "Chart of Boiler Upgrade Scheme grants: £9,000 replacing oil or LPG until 31 March 2027, £7,500 for air or ground source, £5,000 for biomass, £2,500 for air-to-air", "The four grants in England and Wales. Each home can have one.", "top"),
+    "/guides/plug-in-solar": ("plug-in-solar-panels", plugin, ("Plug-in solar:|the rules and|the cost", "From about £450.|No installer needed", (120, 170, 560), plugin), "Drawing of a plug-in solar kit: two panels on a frame in the garden, a cable to an outdoor socket, and a house running its fridge, TV and lights", "How a plug-in kit works. Amber is the power on its way in.", "top"),
+    "/guides/9000-heat-pump-grant-oil-lpg": ("9000-heat-pump-grant-deadline", deadline, ("£9,000 off a|heat pump for|oil homes", "Apply by|31 March 2027", (120, 740, 460), None), "Timeline for the £9,000 heat pump grant: quotes in January, application in the first week of March, reply to Ofgem within 14 days, last day 31 March 2027, then three or six months to fit it", "The deadline is for the application. The work can follow.", "top"),
+    "/guides": ("home-energy-guides", None, ("Home energy|guides", "Grants, heat pumps, solar,|batteries and bills", FULL, None)),
     "/landlords": ("epc-c-rental-homes-2030", epc, ("Getting a|rental ready|for 2030", "EPC C for every tenancy|by 1 October 2030", (20, 10, 640), epc), "The seven EPC bands from A to G, with C marked as the lowest a rental home can have from 1 October 2030", "", "epc"),
     "/quotes": ("installer-quotes", None, ("Quotes from|installers|we've checked", "Heat pumps, solar|and home batteries", (900, 440, 400), None)), "/about": ("about-wattwell", None, ("An honest|guide to|home energy", "How we check what|we tell you", FULL, None)),
     "/for-installers": ("for-installers", None, ("For heat pump,|solar and battery|installers", "List your business", (150, 760, 420), None)), "/privacy": ("privacy", None, ("Privacy|notice", "", FULL, None)),
@@ -354,6 +407,7 @@ PAGES = {   # page: (file name, drawing, share words, share close-up, descriptio
 if __name__ == "__main__":
     p = os.path.join(ROOT, "data/pictures.json"); man = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
     for u, v in PAGES.items():
+        if sys.argv[1:] and u not in sys.argv[1:]: continue      # python3 tools/drawings.py /guides/plug-in-solar draws just that page
         key, fn, sh = v[:3]; e = {"kind": "drawing", "share": f"assets/share/{key}.jpg"}
         save(card(*sh).image(1200), os.path.join(SITE, e["share"]), 86)
         if len(v) > 3:

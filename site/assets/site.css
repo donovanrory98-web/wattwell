@@ -296,3 +296,11 @@ ol.live h3{margin:4px 0 6px;font-size:1.12rem}ol.live p{margin:0 0 6px}.live .wh
 /* the hosting badge covers text on phones; our plan lets us hide it */
 #nl-badge-frame{display:none!important}
 /* map pictures end */
+
+/* tables with four or more columns turn into cards on a phone */
+@media (max-width:640px){.tbl.stack{border:0;background:none;overflow:visible}.tbl.stack table,.tbl.stack tbody,.tbl.stack tr,.tbl.stack td{display:block}.tbl.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tbl.stack tr{border:1px solid var(--line);background:var(--paper);padding:8px 0;margin:0 0 10px}.tbl.stack td{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;border:0;padding:5px 14px;font-weight:600;text-align:right}.tbl.stack td::before{content:attr(data-l);font-weight:400;color:var(--ink-2);text-align:left}
+.tbl.stack td:first-child{display:block;text-align:left;font-weight:700;font-size:1.02rem}.tbl.stack td:first-child::before{content:none}}
+/* the list on /guides */
+.prose .glist,.glist{list-style:none;padding:0;margin:0 0 28px;border-top:1px solid var(--line)}.prose .glist li,.glist li{margin:0;padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:3px}.glist li::before{content:none}.glist a{font-weight:700}.glist span{color:var(--ink-2)}
+.tbl.stack thead th{white-space:normal}.tbl+p,.faq+p{margin-top:16px}

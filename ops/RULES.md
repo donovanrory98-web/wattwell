@@ -15,6 +15,8 @@ Every agent that changes this site follows these. They override any older instru
 9. Events go into data/live.json only; build_live.py lists them on /home-energy-events (no page per event).
 10. REGIONS AND CHECKER (22 Dec 2026): /heat-pump-grant-checker and ten /heat-pump-grants-<region> pages are built by tools/build_regions.py on every deploy from data/official/bus_councils.csv. Updating that CSV updates them. When the £9,000 oil and LPG grant ends on 31 March 2027, the checker switches by itself; the text in build_regions.py and which_guides.py needs changing by hand.
 
+11. ARTICLES (31 Dec 2026, Rory: "how do we go down the article route for all the sites? Like, think massively now"): ops/ARTICLES.md holds the list, in order, and how to write one. A guide is never thin: it answers one question people type, from official pages read that day, with a figure or a sum nobody else shows.
+
 These apply to every agent working on Wattwell (https://www.wattwell.co.uk). Rory wrote or approved each one.
 
 1. Never mention JPMorgan or any employer. Never include a phone number. No surname: sign off as "Rory".
