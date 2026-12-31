@@ -24,7 +24,7 @@ Rory, 17 Dec 2026: "Temporary increase the leads the agents gather to a much lar
 - Page to offer: for link rows, the page on our site that suits them best (see ops/COUNCILS.md). For business rows, their page on our site if one exists, else "".
 - Never invent a fact, an address or a number. Quality first, but say plainly in your report if you fall short of your target and why.
 
-## 4. Who gathers what, up to Sunday 3 January (after that, ops/SEND.md says when)
+## 4. Who gathers what (Magpie: as below, always. Everybody else: only up to Sunday 3 January 2027, then ops/SEND.md says when)
 - Magpie 🐦‍⬛ (twice a day): the four sites not yet online FIRST, 30 rows each per run (120): businesses and link targets.
   - Cast & Creel (fishing lakes): day-ticket fisheries, commercial carp and trout lakes, fly-fishing waters (Ltd); links: angling clubs, tackle shops' "where to fish" pages, Angling Trust regions, council country parks, canal and river trust pages.
   - Lead & Lane (dog days out): dog-friendly attractions, gardens, farm parks, beaches with cafés, dog-friendly holiday parks and pubs (Ltd); links: rescues, dog walking groups, council dog walking and beach-access pages, National Trust and National Landscape walks pages.
