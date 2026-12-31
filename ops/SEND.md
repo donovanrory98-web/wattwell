@@ -41,7 +41,7 @@ Send one at a time, never more than 10 in a burst. If a send fails, Gmail shows 
 2. Record what they say in data/installers.json (Step 1 of ops/DESK.md). Nothing about them goes on the site before March. A council's event goes on the events page the same run.
 3. The second email, the one that asks for a link, waits until their page is up in March. A council or community group can have it as soon as their event is on the events page.
 4. Keep their words. Add a row at the bottom of the tracker's "Answers" tab: Site | Who (the business, never the person) | Kind | What we asked | What they said, word for word | Date | Their page | leave Used in blank. The articles are written from it. Only what was meant for customers.
-5. When Rory puts an article up that quotes them, tell them: "You're in it: [link]. Share it if you like it."
+5. If a row's Used in column shows the address of a live page, one of our articles has quoted them. Whoever has their thread tells them, once: "You're in it: [link]. Share it if you like it." Then write "told YYYY-MM-DD" after the address.
 
 ## 7. In your report
 SENT (reminders, first emails, councils), REPLIES, PAGES UPDATED, LINK ASKED FOR, LINKS WON, ANSWERS KEPT, and "Answer rate, last two weeks: n of m". Then the usual sections in ops/DESK.md.
