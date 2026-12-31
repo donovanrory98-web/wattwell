@@ -397,6 +397,37 @@ def oilprice(phone=False):
     return a
 
 
+def tariffday(phone=False):
+    """What a unit costs hour by hour on each heat pump tariff, average of the 14 regions."""
+    import tariffs as R
+    a = Art(1600, 670) if not phone else Art(900, 930); x0, x1, y0, y1 = (96, 1330, 590, 96) if not phone else (78, 880, 690, 120); f = 1 if not phone else 1.3
+    X_ = lambda h: x0 + (x1 - x0) * h / 24; Y = lambda p: y0 - (y0 - y1) * p / 60; BL = "#4C76B8"
+    a.rect(X_(16), y1 - 8, X_(19) - X_(16), y0 - y1 + 8, TINT)
+    a.text(x0 - 72 if not phone else 10, 40 if not phone else 42, "Pence a unit, hour by hour", 28 * f, B, INK)
+    for g in (0, 20, 40, 60): a.line([(x0, Y(g)), (x1, Y(g))], L2, 2); a.text(x0 - 14, Y(g) + 9, str(g), 25 * f, M, INK3, "end")
+    for h, n in ((0, "midnight"), (4, "4am"), (7, "7am"), (10, "10am"), (13, "1pm"), (16, "4pm"), (19, "7pm"), (22, "10pm")):
+        if phone and h in (7, 10, 19): continue
+        a.line([(X_(h), y0), (X_(h), y0 + 12)], L1, 2); a.text(X_(h) if h else x0 - (0 if not phone else 20), y0 + 42 * (1 if not phone else 1.15), n if h or not phone else "12am", 25 * f, M, INK2, "middle" if h else "start")
+    price = lambda k, h: R.rate(k, 0) if h in R.T[k]["hours"] else R.rate(k, 2) if 16 <= h < 19 else R.rate(k, 1)
+    def step(k, col, w, off=0):
+        pts = []
+        for h in range(24):
+            y = Y(price(k, h)) + off; pts += [(X_(h), y), (X_(h + 1), y)]
+        a.line(pts, "#fff", w + 5); a.line(pts, col, w)
+    step("edf", BL, 5 * f, 9 * f); step("cosy", AMB, 6 * f); step("eon", INK, 7 * f)
+    names = (("cosy", AMB, "Cosy Octopus, fixed"), ("eon", INK, "E.ON Next Pumped"), ("edf", BL, "EDF Heat Pump Tracker"))
+    if not phone:
+        for i, (k, col, n) in enumerate(names):
+            yy = 200 + i * 120; a.line([(1366, yy - 9), (1406, yy - 9)], col, 9); w = n.split(" "); one = " ".join(w[:2]); two = " ".join(w[2:])
+            a.text(1366, yy + 28, one, 25, B, INK); a.text(1366, yy + 58, two, 25, B if k != "cosy" else M, INK)
+    else:
+        for i, (k, col, n) in enumerate(names):
+            yy = 815 + i * 47; a.line([(78, yy - 11), (124, yy - 11)], col, 10); a.text(142, yy, n, 32, B, INK)
+    for k, h, dy, an in (("cosy", 17.5, -16, "middle"), ("eon", 17.5, 40 * f, "middle"), ("cosy", 5.5, 38 * f, "middle"), ("eon", 1.2, -16, "start"), ("eon", 10, 38 * f, "middle"), ("cosy", 10, -16, "middle")):
+        a.text(X_(h), Y(price(k, int(h))) + dy, f"{price(k, int(h)):.0f}p", 27 * f, X, INK, an, halo="#fff" if not 16 <= h < 19 else TINT, hw=6)
+    return a
+
+
 def card(title, sub, crop, src=None):
     """A share picture: a few words beside a close-up of one of the drawings. crop is the x, y and width of the part to show."""
     a = Art(1200, 675); b = src() if src else house("bare")[0]; x, y, w = crop
@@ -421,6 +452,7 @@ PAGES = {   # page: (file name, drawing, share words, share close-up, descriptio
     "/guides/plug-in-solar": ("plug-in-solar-panels", plugin, ("Plug-in solar:|the rules and|the cost", "From about £450.|No installer needed", (120, 170, 560), plugin), "Drawing of a plug-in solar kit: two panels on a frame in the garden, a cable to an outdoor socket, and a house running its fridge, TV and lights", "How a plug-in kit works. Amber is the power on its way in.", "top"),
     "/guides/9000-heat-pump-grant-oil-lpg": ("9000-heat-pump-grant-deadline", deadline, ("£9,000 off a|heat pump for|oil homes", "Apply by|31 March 2027", (120, 740, 460), None), "Timeline for the £9,000 heat pump grant: quotes in January, application in the first week of March, reply to Ofgem within 14 days, last day 31 March 2027, then three or six months to fit it", "The deadline is for the application. The work can follow.", "top"),
     "/guides/heat-pump-vs-oil-boiler-running-costs": ("heating-oil-price-2021-to-2026", oilprice, ("Heat pump|or oil|boiler?", "Which costs less to run|at January 2027 prices", (-14, -76, 928), lambda: oilprice(True)), "Chart of the UK heating oil price each month from 2021 to 2026, from 35p a litre in January 2021 to 111p in October 2026 and 79p in December, with lines at 76p, 87p and 108p where a heat pump costs the same to run", "Above an amber line, that heat pump costs less to run than a modern oil boiler at January 2027's electricity price. Oil prices from GOV.UK.", "top"),
+    "/guides/heat-pump-tariffs": ("heat-pump-tariffs-hour-by-hour", tariffday, ("Which heat|pump tariff is|cheapest?", "January 2027 prices,|region by region", (-6, 40, 900), lambda: tariffday(True)), "Chart of what a unit of electricity costs hour by hour in January 2027: E.ON Next Pumped is 19p overnight, 26p by day and 46p from 4pm to 7pm, Cosy Octopus is 16p in its cheap hours, 33p otherwise and 50p from 4pm to 7pm, EDF is 23p or 33p with no peak", "The shaded hours are 4pm to 7pm. Averages of the 14 regions, from the suppliers’ own price lists.", "here"),
     "/guides/": ("home-energy-guides", None, ("Home energy|guides", "Grants, heat pumps, solar,|batteries and bills", FULL, None)),
     "/landlords": ("epc-c-rental-homes-2030", epc, ("Getting a|rental ready|for 2030", "EPC C for every tenancy|by 1 October 2030", (20, 10, 640), epc), "The seven EPC bands from A to G, with C marked as the lowest a rental home can have from 1 October 2030", "", "epc"),
     "/quotes": ("installer-quotes", None, ("Quotes from|installers|we've checked", "Heat pumps, solar|and home batteries", (900, 440, 400), None)), "/about": ("about-wattwell", None, ("An honest|guide to|home energy", "How we check what|we tell you", FULL, None)),
