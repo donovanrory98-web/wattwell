@@ -50,7 +50,7 @@ Leave it out if we can't meet number 2 or number 3. A page that only says what t
 3. Say something only we can say: a sum nobody else shows, our council table, a date worked back from a deadline.
 4. If two official pages disagree, say so and tell people who to ask.
 5. Never recommend a loan, lender or insurer, and never arrange one. Facts about a government loan scheme are fine if they come from GOV.UK.
-6. Add it with page() in tools/more_guides.py, add a line in hub() there, a link in tools/theme.py and a drawing or share picture in tools/drawings.py (`python3 tools/drawings.py /guides/<name>` makes just that one).
+6. Add it with page() in tools/more_guides.py, add a line in hub() there, a link in tools/theme.py and a drawing or share picture in tools/drawings.py (`python3 tools/drawings.py /guides/<name>` makes just that one). Then choose its photograph in data/look.json ("Photographs, paper" in RULES.md).
    If you run tools/which_guides.py, run tools/more_guides.py straight after: it puts the links back.
 7. Titles up to 62 characters, descriptions 110 to 160. No long dashes, no filler. Leave out what you can't find.
 8. One push a day at most. Netlify charges for each one.

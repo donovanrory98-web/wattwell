@@ -1,0 +1,152 @@
+{
+ "_note": "What the photographs, articles page and newsletter show. Read tools/look.py for how each part is used. Photographs: free Unsplash licence only, never Unsplash+, never one that could be taken for an installer we list.",
+ "site": {
+  "name": "Wattwell",
+  "base": "https://www.wattwell.co.uk",
+  "css": "/assets/site.css",
+  "out": "/assets/photos",
+  "ua": "WattwellBuild/1.0 (https://www.wattwell.co.uk; rory@wattwell.co.uk)",
+  "nav": [
+   "All guides",
+   "Articles"
+  ],
+  "about": "/about",
+  "who": "These are real photographs, free to use under the Unsplash licence. They show the sort of kit and home we're writing about. Nobody in them is an installer we list, and no make shown is a recommendation."
+ },
+ "hero": {
+  "photo": "fitter",
+  "section": "<section class=\"hero3\">",
+  "wrap": "<div class=\"hero-grid\">",
+  "drop": true
+ },
+ "photos": {
+  "fitter": {
+   "id": "photo-1624397640148-949b1732bb0a",
+   "page": "person-installing-solar-panel-on-roof-wmaP3Tl80ww",
+   "by": "Bill Mead",
+   "alt": "Somebody fitting a solar panel on a roof"
+  },
+  "brickpump": {
+   "id": "photo-1776860150305-108ed577d7d4",
+   "page": "outdoor-heat-pump-unit-next-to-a-brick-building-4VCm8l6wLQY",
+   "by": "alpha innotec",
+   "alt": "A heat pump outside a brick building"
+  },
+  "modernpump": {
+   "id": "photo-1776860155275-eee24bfb1dee",
+   "page": "modern-house-exterior-with-heat-pump-unit-kblddocwPa0",
+   "by": "alpha innotec",
+   "alt": "A modern house with a heat pump outside"
+  },
+  "roofcrew": {
+   "id": "photo-1660330589257-813305a4a383",
+   "page": "a-man-on-a-roof-Q8V1EEvnJgk",
+   "by": "Raze Solar",
+   "alt": "A man working on a roof"
+  },
+  "brickhouse": {
+   "id": "flagged/photo-1566838616631-f2618f74a6a2",
+   "page": "brown-brick-house-with-solar-panels-on-roof-9CalgkSRZb8",
+   "by": "Vivint Solar",
+   "alt": "A brick house with solar panels on the roof"
+  },
+  "tiledroof": {
+   "id": "photo-1780445392694-c95056ed12e2",
+   "page": "solar-panel-on-a-tiled-roof-in-a-residential-area-cegR6cIqo_U",
+   "by": "Sergio Martins",
+   "alt": "A solar panel on a tiled roof"
+  },
+  "catrad": {
+   "id": "photo-1575199529471-12f5d98b24d3",
+   "page": "white-and-black-cat-on-white-radiator-heater-2VCtLsPEaWI",
+   "by": "he gong",
+   "alt": "A black and white cat on top of a radiator"
+  },
+  "hand": {
+   "id": "photo-1759216853052-883040267c8c",
+   "page": "hand-adjusting-a-digital-thermostat-display-mi95KiB9934",
+   "by": "HUUM",
+   "alt": "A hand turning a thermostat"
+  },
+  "stat": {
+   "id": "photo-1619140099965-06d74aaf51fa",
+   "page": "white-and-gray-thermostat-at-19-5-fSLI8RdCdyk",
+   "by": "Erik Mclean",
+   "alt": "A thermostat set to 19.5 degrees"
+  },
+  "rad": {
+   "id": "photo-1669725341213-7379ff6c90d5",
+   "page": "a-white-radiator-in-a-room-N6KVqGA44ZI",
+   "by": "e24",
+   "alt": "A white radiator in a room"
+  },
+  "cottage": {
+   "id": "photo-1777297905260-5a421452d3ad",
+   "page": "stone-cottage-with-tiled-roof-and-twin-chimneys-gzPHX2hEV2w",
+   "by": "T",
+   "alt": "A stone cottage with two chimneys"
+  }
+ },
+ "tops": {
+  "/about": "catrad"
+ },
+ "articles": {
+  "page": "/guides/",
+  "lead_title": "Start here",
+  "photos": {
+   "/guides/9000-heat-pump-grant-oil-lpg": "cottage",
+   "/guides/boiler-upgrade-scheme": "modernpump",
+   "/guides/vat-on-solar-and-heat-pumps-2027": "roofcrew",
+   "/guides/household-energy-payment": "rad",
+   "/heat-pump-grant-checker": "hand",
+   "/guides/heat-pumps": "brickpump",
+   "/guides/which-heat-pump": "modernpump",
+   "/guides/energy-price-cap-january-2027": "stat",
+   "/guides/heat-pump-tariffs": "hand",
+   "/guides/heat-pump-vs-oil-boiler-running-costs": "catrad",
+   "/guides/solar-panels": "brickhouse",
+   "/guides/plug-in-solar": "tiledroof",
+   "/guides/home-batteries": "fitter",
+   "/guides/home-energy-jargon": "roofcrew",
+   "/landlords": "brickhouse",
+   "/heat-pump-grants-by-council": "brickpump",
+   "/boiler-upgrade-scheme-statistics": "tiledroof",
+   "/right-now": "stat"
+  },
+  "spare": [
+   "brickhouse",
+   "stat",
+   "hand",
+   "brickpump"
+  ],
+  "lead": [
+   "/guides/9000-heat-pump-grant-oil-lpg",
+   "/guides/heat-pumps",
+   "/guides/solar-panels"
+  ],
+  "notop": [
+   "/landlords"
+  ]
+ },
+ "home": {
+  "title": "Articles",
+  "all": "See them all",
+  "show": [
+   "/guides/9000-heat-pump-grant-oil-lpg",
+   "/guides/heat-pump-tariffs",
+   "/guides/energy-price-cap-january-2027",
+   "/guides/solar-panels",
+   "/guides/heat-pump-vs-oil-boiler-running-costs",
+   "/guides/home-batteries"
+  ],
+  "n": 6,
+  "before": "<section class=\"band2\">"
+ },
+ "news": {
+  "photo": "catrad",
+  "title": "One email a month about the price of staying warm",
+  "line": "What the grants, the price cap and the tariffs have done, and the dates you can't miss. The next big one is 31 March.",
+  "button": "Sign me up",
+  "small": "We only use your address for this, and nobody will ring you. Leave whenever you like. <a href=\"/privacy\">Privacy notice</a>"
+ }
+}

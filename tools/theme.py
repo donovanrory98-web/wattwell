@@ -9,7 +9,7 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32
         '<path d="M7 21.5a9 9 0 0 1 18 0" fill="none" stroke="#F2A900" stroke-width="2.6" stroke-linecap="round"/>'
         '<path d="M16 21.5l5-6.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="21.5" r="2.1" fill="#fff"/></svg>')
 NAV = [("/heat-pump-grant-checker", "Grant checker"), ("/right-now", "Right now"), ("/guides/heat-pumps", "Heat pumps"), ("/guides/solar-panels", "Solar"), ("/guides/home-batteries", "Batteries"),
-       ("/heat-pump-grants-by-council", "Grants by council"), ("/landlords", "Landlords"), ("/guides/", "All guides")]
+       ("/heat-pump-grants-by-council", "Grants by council"), ("/landlords", "Landlords"), ("/guides/", "Articles")]
 
 
 def header(cur):

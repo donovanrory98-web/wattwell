@@ -40,3 +40,13 @@ tools/pictures.py runs last on every deploy. It puts the drawings and council ma
 - tools/maps.py draws the council maps from data/official/bus_councils.csv. Run it whenever that file is updated, and change the month in its titles.
 - To run them: `pip install --break-system-packages pillow numpy opencv-python-headless cairocffi pyproj cairosvg uharfbuzz fonttools`.
 - Amber means anything that makes, stores or carries energy. Keep to that. Never use AI-made pictures.
+
+## Photographs, paper, the articles page and the newsletter (1 Jan 2027, Rory: "actual pictures, rather than AI drawings... a bit more human... textures... an articles area... newsletter")
+tools/look.py runs on every deploy, after pictures.py, and reads data/look.json. It puts the photographs, the paper and the newsletter on the pages. The repo keeps the plain pages, so don't commit its output. Nothing it does needs running by hand.
+- A new article: add it to hub() in tools/more_guides.py as before. It then shows on the Articles page with a photograph by itself. To choose the photograph, add the article's address under articles, photos in data/look.json.
+- Photographs come from Unsplash, free licence only (the page says "Free to use under the Unsplash License"). Never Unsplash+, never AI-made, and never one that could be taken for an installer we list.
+- Copy the photographer's name and the photograph's page address exactly from Unsplash. If you can't open the page to copy them, don't use it. Describe only what's in the picture.
+- Words never go straight on a photograph. They go on the paper note, so any photograph works.
+- Drawings stay only where they teach something (a chart, a labelled diagram, a map). Never as the main picture on a page.
+- Sign-ups go to the Netlify form called newsletter. The page promises one email a month. Nothing sends by itself, and nobody emails the list unless Rory asks.
+- tools/look.py and the first half of tools/look.css are the same on all five sites. This site's own colours and material (slate) are at the end of look.css. If you change the shared part here, change it on the other four.
