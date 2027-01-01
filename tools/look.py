@@ -17,8 +17,9 @@ data/look.json says what goes where:
 In a page or a builder, <!--lk:KEY:SHAPE--> puts a photograph exactly there.
 
 Each photograph is downloaded once per build, cropped to shape, into the site folder, and Netlify's image service serves the
-sizes. If a download fails, the page uses the photograph's own address on Unsplash instead, so there is never a gap."""
-import concurrent.futures as cf, html, json, os, re, struct, sys, urllib.parse, urllib.request
+sizes. If a download fails, the page uses the photograph's own address on Unsplash instead. If Unsplash says the photograph has been
+taken down, a spare one goes in its place. So there is never a gap."""
+import concurrent.futures as cf, html, json, os, re, struct, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -52,17 +53,26 @@ def fetch(k, shape):
     if os.path.exists(d) and os.path.getsize(d) > 8000: return True
     os.makedirs(os.path.dirname(d), exist_ok=True)
     if MISS[0] >= 8 and not MISS[1]: return False  # Unsplash can't be reached today, so don't keep the deploy waiting
-    for _ in range(2):
+    for wait in (0, 2, 5):  # Unsplash turns some away when several sites build at once, so ask again more slowly
+        time.sleep(wait)
         try:
             r = urllib.request.Request(crop(k, *SHAPE[shape]), headers={"User-Agent": S["ua"], "Accept": "image/jpeg"})
             b = urllib.request.urlopen(r, timeout=15).read()
             if b[:2] == b"\xff\xd8" and len(b) > 8000: open(d, "wb").write(b); MISS[1] += 1; return True
+        except urllib.error.HTTPError as e:
+            why = f"HTTP {e.code}"
+            if e.code in (404, 410): GONE.add(k); break
         except Exception as e: why = f"{type(e).__name__} {str(e)[:60]}"
         else: why = "not a photograph"
     MISS[0] += 1; print("look: using Unsplash's own address for", k, shape, why); return False
 
 
-GOT, MISS = {}, [0, 0]  # what we have; how many failed, how many worked
+GOT, MISS, GONE = {}, [0, 0], set()  # what we have; how many failed and how many worked; photographs Unsplash no longer has
+def alive(k):
+    """The photograph, or a spare one if it has been taken down."""
+    return k if k not in GONE else next((s for s in A.get("spare", []) if s not in GONE), k)
+
+
 def have(k, shape):
     if "file" in PH[k]: return True
     if (k, shape) not in GOT: GOT[k, shape] = fetch(k, shape)
@@ -143,8 +153,8 @@ def read_list(t):
 
 def photo_for(u, n=0):
     m = A.get("photos", {})
-    if u in m: return m[u]
-    sp = A.get("spare") or list(PH); return sp[sum(map(ord, u)) % len(sp)]
+    if u in m: return alive(m[u])
+    sp = A.get("spare") or list(PH); return alive(sp[sum(map(ord, u)) % len(sp)])
 
 
 def card(u, title, line, tag="", big=False, n=0, sizes=None):
@@ -217,8 +227,8 @@ def news(u):
     n = C.get("news")
     if not n or u in n.get("skip", []) or u.startswith("/thanks") or ("only" in n and u not in n["only"]): return ""
     form, trap, to = n.get("form", "newsletter"), n.get("trap", "website"), n.get("to", "/thanks-newsletter")
-    chip = PH[n["photo"]].get("chip")
-    return (f'{L0}<section class="lk-news" aria-labelledby="lk-nh"><div class="wrap lk-news-in"><div class="lk-print lk-np">{image(n["photo"], "print", "(max-width:700px) 60vw, 300px")}' + (f'<span class="lk-chip">{chip}</span>' if chip else "") + "</div>"
+    k = alive(n["photo"]); chip = PH[k].get("chip")
+    return (f'{L0}<section class="lk-news" aria-labelledby="lk-nh"><div class="wrap lk-news-in"><div class="lk-print lk-np">{image(k, "print", "(max-width:700px) 60vw, 300px")}' + (f'<span class="lk-chip">{chip}</span>' if chip else "") + "</div>"
             f'<div class="lk-nt"><h2 id="lk-nh">{n["title"]}</h2><p>{n["line"]}</p>'
             f'<form class="lk-form" name="{form}" method="POST" action="{to}" data-netlify="true" netlify-honeypot="{trap}">'
             f'<input type="hidden" name="form-name" value="{form}">' + (f'<input type="hidden" name="page" value="{E(u)}">' if form == "newsletter" else "") +
@@ -261,7 +271,7 @@ def top(t, u, k):
 
 
 def hero(t):
-    h = C.get("hero"); k = h["photo"]; SEEN.setdefault("/", []).append(path(k, "hero"))
+    h = C.get("hero"); k = alive(h["photo"]); SEEN.setdefault("/", []).append(path(k, "hero"))
     if h.get("drop"): t = re.sub(r"(<!--pic:slot-->)\s*<!--pic-->.*?<!--/pic-->", r"\1", t, count=1, flags=re.S)
     f = f'{L0}<figure class="lk-pic">{wide(k, "hero", sizes="68vw")}<i class="lk-tear" aria-hidden="true"></i><figcaption>{credit(k)}</figcaption></figure>{L1}'
     m = re.search(h["section"], t)
@@ -318,7 +328,7 @@ def main():
     for u, k in list(tops.items()) + ([(u, k) for u, k in am.items() if u not in A.get("notop", [])] if A.get("tops", True) else []): need |= {(k, "top"), (k, "phone"), (k, "share")}
     need |= {(k, "card") for k in am.values()}
     if C.get("news"): need.add((C["news"]["photo"], "print"))
-    with cf.ThreadPoolExecutor(8) as ex: list(ex.map(lambda x: have(*x), [x for x in need if x[0] in PH]))
+    with cf.ThreadPoolExecutor(4) as ex: list(ex.map(lambda x: have(*x), [x for x in need if x[0] in PH]))
     done = 0
     for d, _, fs in os.walk(SITE):
         for f in fs:
@@ -327,13 +337,13 @@ def main():
             if "<main" not in t or "</main>" not in t or "data-nolook" in t: continue
             u = "/" + os.path.relpath(p, SITE).replace(os.sep, "/"); u = re.sub(r"(?:index)?\.html$", "", u) if u.endswith("index.html") else u[:-5]
             if u in C.get("undraw", []): t = re.sub(r"<!--pic-->(?:(?!<!--/pic-->).)*<!--/pic-->", lambda m: m[0] if "/maps/" in m[0] else "", t, flags=re.S)
-            t = re.sub(r"<!--lk:([a-z0-9-]+):([a-z]+)-->", lambda m: m[0] + f'{L0}{image(m[1], m[2], "(max-width:700px) 92vw, 380px")}{L1}' if m[1] in PH and m[2] in SHAPE else "", t)
-            if u == "/" and C.get("hero"): t = share(hero(t), C["hero"]["photo"])
+            t = re.sub(r"<!--lk:([a-z0-9-]+):([a-z]+)-->", lambda m: m[0] + f'{L0}{image(alive(m[1]), m[2], "(max-width:700px) 92vw, 380px")}{L1}' if m[1] in PH and m[2] in SHAPE else "", t)
+            if u == "/" and C.get("hero"): t = share(hero(t), alive(C["hero"]["photo"]))
             if u == "/" and C.get("home"):
                 m = re.search(C["home"]["before"], t); i = m.start() if m else t.find("</main>"); t = t[:i] + strip(arts) + t[i:]
             if u == HUB and arts: t = mark(hub(t, arts), "lk-hubpage")
             k = tops.get(u) or (am.get(u) if A.get("tops", True) and u not in A.get("notop", []) else None)
-            if k: t = share(top(t, u, k), k)
+            if k: k = alive(k); t = share(top(t, u, k), k)
             if u in am:
                 i = t.find("</main>"); t = t[:i] + more(u, arts) + t[i:]; t = t.replace("</head>", article_ld(t, u, k) + "</head>", 1)
             if u == S.get("about", "/about"): t = about(t)
