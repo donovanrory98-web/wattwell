@@ -2,4 +2,4 @@
   # nothing is published unless the newest commit says [publish]: see ops
   ignore = "git log -1 --format=%B $COMMIT_REF | grep -qF '[publish]' || exit 0; git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ data/ tools/"
   publish = "site"
-  command = "(python3 tools/build_live.py || true) && (python3 tools/build_data.py || true) && (python3 tools/build_regions.py || true) && (python3 tools/theme.py || true) && (python3 tools/legal_links.py || true) && (python3 tools/utm.py wattwell.co.uk || true) && (python3 tools/photos.py || true) && (python3 tools/pictures.py || true) && (python3 tools/look.py || true)"
+  command = "(python3 tools/build_live.py || true) && (python3 tools/build_data.py || true) && (python3 tools/build_regions.py || true) && (python3 tools/theme.py || true) && (python3 tools/legal_links.py || true) && (python3 tools/utm.py wattwell.co.uk || true) && (python3 tools/photos.py || true) && (python3 tools/pictures.py || true) && (python3 tools/look.py || true) && (python3 tools/titles.py || true)"

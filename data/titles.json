@@ -1,0 +1,3 @@
+{
+ "_note": "Better titles and descriptions for pages people already find on Google. tools/titles.py puts them on the built pages on every deploy. Key: the page's file under site/, with .html. title 60 characters or fewer, description 155 or fewer, true to what the page says today, no long dashes. why: the search it's for. on: the date it was added. Curlew adds up to three a week for each site, and takes one out if the page does worse for it."
+}
