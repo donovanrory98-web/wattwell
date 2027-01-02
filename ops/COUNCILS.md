@@ -27,7 +27,7 @@ FINDING ADDRESSES (if you are short of 15): town and parish councils almost alwa
 The bank is the rows marked "link:" in this site's Leads tab of the Outreach tracker (ops/SEND.md, part 4). The older ops/council_leads.jsonl files aren't used any more.
 
 ## The email
-The words are in Rory's doc (ops/SEND.md, part 2), under "Councils and tourist boards". Name the exact page of theirs you were on, one true thing that's only on it, and one useful detail about a place near them. That's how the Chilterns and Kent rail links were won.
+The words are in Rory's doc (ops/SEND.md, part 2), under "Councils and tourist boards". Ask what's going on near them, and put our page in the P.S. under Rory's name. Name the exact page of theirs you were on, one true thing that's only on it, and one useful detail about a place near them. That's how the Chilterns and Kent rail links were won.
 If they'd like a short paragraph for their page: write 2 to 3 plain, true sentences from our own page's figures, ending with our link, and send it the same day. If they'd like a page for their area: list it under NEEDS RORY ("area page wanted: [area], [organisation]").
 Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
 
